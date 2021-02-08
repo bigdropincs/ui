@@ -4,16 +4,12 @@ import DashboardLayout from "components/DashboardLayout";
 import DashboardSection from "components/DashboardSection";
 import { requireAuth } from "util/auth.js";
 
-function DashboardPage() {
-  return (
-    <>
-      <Head>
-        <title>UI | Dashboard</title>
-      </Head>
-      <DashboardSection />
-    </>
-  );
-}
+const DashboardPage = () => <>
+  <Head>
+    <title>UI | Dashboard</title>
+  </Head>
+  <DashboardSection />
+</>;
 
 DashboardPage.Layout = DashboardLayout;
 
