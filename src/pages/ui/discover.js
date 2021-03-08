@@ -10,7 +10,7 @@ const DiscoverPage = () => {
       <Head>
         <title>UI | Discover Capsules</title>
       </Head>
-      <DashboardSection section="discover" />
+      <DashboardSection discover />
     </>
   );
 };

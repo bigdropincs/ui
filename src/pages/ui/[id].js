@@ -1,17 +1,18 @@
 import React from "react";
 import Head from "next/head";
-import DashboardLayout from "components/DashboardLayout";
+import DashboardFullLayout from "components/DashboardFullLayout";
+import UIDetailsSection from "components/UIDetailsSection";
 import { requireAuth } from "util/auth.js";
 
-const CapsulePage = ({ title }) => (
+const UIPage = ({ title }) => (
   <>
     <Head>
-      <title>UI | {title || "Untitled Capsule"}</title>
+      <title>UI | {title || "Untitled UI"}</title>
     </Head>
-    <p>Capsule Page...</p>
+    <UIDetailsSection />
   </>
 );
 
-CapsulePage.Layout = DashboardLayout;
+UIPage.Layout = DashboardFullLayout;
 
-export default requireAuth(CapsulePage);
+export default requireAuth(UIPage);
