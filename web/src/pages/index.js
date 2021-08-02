@@ -82,7 +82,7 @@ const IndexPage = () => {
 
   return (
     <>
-      <SEO title="UI | Bookmark your inspirations" />
+      <SEO />
       <style global jsx>
         {`
           html {
