@@ -1,5 +1,5 @@
 {
-  "extends": "@ui/config/tsconfig/next.json",
+  "extends": "@ui/config/tsconfig/nextjs.json",
   "compilerOptions": {
     "baseUrl": "."
   },
