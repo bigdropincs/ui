@@ -1,4 +1,3 @@
-// @ts-check
 /** @type {import('@ui/components').UIConfig} */
 const config = {
   themes: {

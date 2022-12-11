@@ -26,7 +26,7 @@ import s from "./SectionFigmaPlugin.module.css";
 
 const themes = [
   {
-    name: "@ui/components",
+    name: "ui",
     color: "#5A58F2",
   },
   {

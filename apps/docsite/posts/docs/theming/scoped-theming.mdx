@@ -9,7 +9,7 @@ We've already learned that you're picking the main application theme by passing 
 import { UI } from "@ui/components";
 import "@ui/components/themes/@ui/components/theme.css";
 
-const Application = ({ children }) => <UI theme="@ui/components">{children}</UI>;
+const Application = ({ children }) => <UI theme="ui">{children}</UI>;
 ```
 
 To apply a different theme to a part of the application, we can use `ThemeProvider` provider utility and a pass a custom theme to it.
@@ -20,7 +20,7 @@ import "@ui/components/themes/@ui/components/theme.css";
 import "themes/productTheme/theme.css";
 
 const Application = () => (
-  <UI theme="@ui/components">
+  <UI theme="ui">
     UI theme is used here
     <ThemeProvider theme="productTheme">Product theme is used here</ThemeProvider>
   </UI>
@@ -46,7 +46,7 @@ Instead of introducing custom css overrides, you can create a lightweight theme 
 ```
 
 ```code
-<UI theme="@ui/components">
+<UI theme="ui">
   <View gap={3} direction="row">
     <Button color="primary">Share</Button>
 

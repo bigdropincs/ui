@@ -9,6 +9,7 @@ import Header from "components/Header";
 
 import "@ui/components/styles.css";
 
+import "themes/ui/theme.css";
 import "themes/funky/theme.css";
 import "themes/classic/theme.css";
 import "themes/figma/theme.css";
@@ -24,7 +25,7 @@ const AppWrapper = ({ Component, pageProps }: any) => {
 
   useIsomorphicLayoutEffect(() => {
     const nextMode = localStorage.getItem(
-      "__@ui/components-mode"
+      "__ui-mode"
     ) as UIProps["defaultColorMode"];
     setColorMode(nextMode || "light");
   }, [setColorMode]);
