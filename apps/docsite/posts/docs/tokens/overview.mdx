@@ -15,22 +15,22 @@ Using design tokens instead of hardcoded values allows you to make sweeping chan
 
 ## Using tokens
 
-In Reshaped, we provide design tokens as CSS variables.
-They are used in Reshaped components, and you can use them in your custom components built on top of Reshaped.
+In UI, we provide design tokens as CSS variables.
+They are used in UI components, and you can use them in your custom components built on top of UI.
 All CSS variables start with an `--rs` prefix to avoid conflicts with external variables.
-Reshaped color tokens automatically support dark mode, so you won't need to keep styles for both modes separately.
+UI color tokens automatically support dark mode, so you won't need to keep styles for both modes separately.
 
-To access the token values, first, you need to wrap your application with the `Reshaped` provider and pass the theme and mode you would like to use.
-In the following example, we're using the theme provided by the Reshaped package. However, you can also create your custom theme and use it the same way.
+To access the token values, first, you need to wrap your application with the `UI` provider and pass the theme and mode you would like to use.
+In the following example, we're using the theme provided by the UI package. However, you can also create your custom theme and use it the same way.
 
 ```code
-import { Reshaped } from "@ui/components";
+import { UI } from "@ui/components";
 import "@ui/components/themes/@ui/components/theme.css";
 
 const Application = ({ children }) => (
-  <Reshaped theme="@ui/components" defaultColorMode="dark">
+  <UI theme="@ui/components" defaultColorMode="dark">
     {children}
-  </Reshaped>
+  </UI>
 );
 ```
 

@@ -8,7 +8,7 @@ const Meta = (props: {
   image?: string;
 }) => {
   const { title, titleEnding, description, image } = props;
-  const titleBase = "Reshaped";
+  const titleBase = "UI";
   const shareTitle = [title, titleBase, titleEnding]
     .filter(Boolean)
     .join(" - ");

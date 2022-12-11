@@ -1,7 +1,7 @@
 import React from "react";
 import { useTheme } from "@ui/components";
 
-const IconReshaped = () => {
+const IconUI = () => {
   const { colorMode } = useTheme();
 
   return (
@@ -16,4 +16,4 @@ const IconReshaped = () => {
   );
 };
 
-export default IconReshaped;
+export default IconUI;

@@ -1,5 +1,5 @@
 // @ts-check
-/** @type {import('@ui/components').ReshapedConfig} */
+/** @type {import('@ui/components').UIConfig} */
 const config = {
   themes: {
     funky: {

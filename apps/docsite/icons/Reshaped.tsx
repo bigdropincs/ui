@@ -1,7 +1,7 @@
 import React from "react";
 import { useTheme } from "@ui/components";
 
-const IconReshaped = () => {
+const IconUI = () => {
   return (
     <svg viewBox="0 0 23 23" xmlns="http://www.w3.org/2000/svg">
       <path
@@ -14,4 +14,4 @@ const IconReshaped = () => {
   );
 };
 
-export default IconReshaped;
+export default IconUI;

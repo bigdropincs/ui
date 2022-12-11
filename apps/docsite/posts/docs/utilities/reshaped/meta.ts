@@ -1,11 +1,11 @@
 import { DocsMeta, ControlType } from "types/meta";
 
 const meta: DocsMeta = {
-  title: "Reshaped provider",
+  title: "UI provider",
   description:
     "Global context provider that provides all of our and your components with a shared context.",
-  componentImport: 'import { Reshaped } from "@ui/components";',
-  typeImport: 'import type { ReshapedProps } from "@ui/components";',
+  componentImport: 'import { UI } from "@ui/components";',
+  typeImport: 'import type { UIProps } from "@ui/components";',
   properties: {
     base: {
       theme: {

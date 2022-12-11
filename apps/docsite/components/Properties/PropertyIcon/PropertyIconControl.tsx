@@ -1,6 +1,6 @@
 import React from "react";
 import { Tabs, Text } from "@ui/components";
-import IconZap from "@ui/components/icons/Zap";
+import IconZap from "icons/Zap";
 import IconHeart from "icons/Heart";
 import IconLink from "icons/Link";
 import PropertyBaseControl from "../PropertyBase/PropertyBaseControl";

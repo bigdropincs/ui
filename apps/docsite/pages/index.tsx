@@ -1,4 +1,3 @@
-import React from "react";
 import { View, Text } from "@ui/components";
 import SectionHero from "components/SectionHero";
 import SectionUsers from "components/SectionUsers";

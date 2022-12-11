@@ -308,7 +308,7 @@ const menu: MenuItem[] = [
     items: [
       {
         url: "/content/docs/utilities/@ui/components",
-        title: "Reshaped provider",
+        title: "UI provider",
         keywords: ["rtl", "color mode", "theme", "theming"],
       },
       {

@@ -3,27 +3,27 @@ title: Scoped Theming
 ---
 
 Scoped theming is a concept to apply theme values to a specific part of the page instead of the whole application.
-We've already learned that you're picking the main application theme by passing it to Reshaped provider.
+We've already learned that you're picking the main application theme by passing it to UI provider.
 
 ```code
-import { Reshaped } from "@ui/components";
+import { UI } from "@ui/components";
 import "@ui/components/themes/@ui/components/theme.css";
 
-const Application = ({ children }) => <Reshaped theme="@ui/components">{children}</Reshaped>;
+const Application = ({ children }) => <UI theme="@ui/components">{children}</UI>;
 ```
 
 To apply a different theme to a part of the application, we can use `ThemeProvider` provider utility and a pass a custom theme to it.
 
 ```code
-import { Reshaped, ThemeProvider } from "@ui/components";
+import { UI, ThemeProvider } from "@ui/components";
 import "@ui/components/themes/@ui/components/theme.css";
 import "themes/productTheme/theme.css";
 
 const Application = () => (
-  <Reshaped theme="@ui/components">
-    Reshaped theme is used here
+  <UI theme="@ui/components">
+    UI theme is used here
     <ThemeProvider theme="productTheme">Product theme is used here</ThemeProvider>
-  </Reshaped>
+  </UI>
 );
 ```
 
@@ -46,7 +46,7 @@ Instead of introducing custom css overrides, you can create a lightweight theme 
 ```
 
 ```code
-<Reshaped theme="@ui/components">
+<UI theme="@ui/components">
   <View gap={3} direction="row">
     <Button color="primary">Share</Button>
 
@@ -56,7 +56,7 @@ Instead of introducing custom css overrides, you can create a lightweight theme 
       </Button>
     </ThemeProvider>
   </View>
-</Reshaped>
+</UI>
 ```
 
 ## Scoped color mode

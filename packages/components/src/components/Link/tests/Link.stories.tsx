@@ -11,7 +11,7 @@ export const variant = () => (
   <Example>
     <Example.Item title="variant: underline">
       <Link href="http://ui.so" attributes={{ target: "_blank" }}>
-        Reshaped
+        UI
       </Link>
     </Example.Item>
     <Example.Item title="variant: plain">

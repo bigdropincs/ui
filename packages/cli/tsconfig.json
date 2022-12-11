@@ -1,7 +1,0 @@
-{
-  "extends": "@ui/config/tsconfig/node16.json",
-  "compilerOptions": {
-    "baseUrl": "src"
-  },
-  "include": ["src/cli", "src/themes/index.ts"]
-}

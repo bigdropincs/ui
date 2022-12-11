@@ -1,6 +1,6 @@
 import React from "react";
 import { View, Avatar } from "@ui/components";
-import IconZap from "@ui/components/icons/Zap";
+import IconZap from "icons/Zap";
 import Example from "./Example";
 
 const ExampleAvatar = () => (

@@ -150,23 +150,23 @@ function Example() {
 }
 ```
 
-Toasts support global options per screen region passed through the Reshaped provider.
+Toasts support global options per screen region passed through the UI provider.
 For every region, you can define the area's width and disable the stacking behavior.
 
 ```code
-<Reshaped
+<UI
   toastOptions={{
     'bottom-start': { width: "460px", expanded: true }
   }}
 >
   ...
-</Reshaped>
+</UI>
 ```
 
 <Grid>
   <CrossLink
     href="/content/docs/utilities/@ui/components"
-    title="Reshaped"
+    title="UI"
   />
 </Grid>
 
@@ -249,7 +249,7 @@ function Example() {
       onClick={() => {
         const id = toast.show({
           startSlot: <Avatar initials="RS" color="primary" size={10} />,
-          text: "Reshaped has logged in",
+          text: "UI has logged in",
           color: "neutral",
         });
       }}

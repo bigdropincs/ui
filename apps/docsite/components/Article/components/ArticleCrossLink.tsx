@@ -1,7 +1,7 @@
 import React from "react";
 import Link from "next/link";
 import { Card, Icon, View, Text } from "@ui/components";
-import IconArrow from "@ui/components/icons/ArrowUpRight";
+import IconArrow from "icons/ArrowUpRight";
 
 type Props = {
   title: string;

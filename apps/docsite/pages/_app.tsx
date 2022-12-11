@@ -2,13 +2,13 @@ import React from "react";
 import Head from "next/head";
 import { useRouter } from "next/router";
 import ReactGA from "react-ga4";
-import { Reshaped, ReshapedProps } from "@ui/components";
+import { UI, UIProps } from "@ui/components";
 import useStoredColorMode from "hooks/useStoredColorMode";
 import Meta from "components/Meta";
 import Header from "components/Header";
-import { AuthProvider } from "hooks/useAuth";
-import "@ui/components/themes/@ui/components/theme.css";
-import "@ui/components/themes/fragments/twitter/theme.css";
+
+import "@ui/components/styles.css";
+
 import "themes/funky/theme.css";
 import "themes/classic/theme.css";
 import "themes/figma/theme.css";
@@ -25,7 +25,7 @@ const AppWrapper = ({ Component, pageProps }: any) => {
   useIsomorphicLayoutEffect(() => {
     const nextMode = localStorage.getItem(
       "__@ui/components-mode"
-    ) as ReshapedProps["defaultColorMode"];
+    ) as UIProps["defaultColorMode"];
     setColorMode(nextMode || "light");
   }, [setColorMode]);
 
@@ -48,28 +48,22 @@ const AppWrapper = ({ Component, pageProps }: any) => {
 
   const title = "Design system built for your scale with React and Figma";
   const description =
-    "Reshaped provides professionally crafted component libraries in React and Figma to make your product design and development faster.";
+    "UI provides professionally crafted component libraries in React and Figma to make your product design and development faster.";
 
   return (
     <>
       <Head>
-        <link
-          rel="canonical"
-          href={`https://@ui/components.so${router.asPath}`}
-        />
+        <link rel="canonical" href={`https://ui.dropincs.com${router.asPath}`} />
         <meta name="viewport" content="width=device-width" />
         <meta name="theme-color" content="#fff" />
-        <meta
-          name="image"
-          content="https://@ui/components.so/img/share-rs.png"
-        />
+        <meta name="image" content="https://ui.dropincs.com/img/share-rs.png" />
         <meta
           name="twitter:image"
-          content="https://@ui/components.so/img/share-rs.png"
+          content="https://ui.dropincs.com/img/share-rs.png"
         />
         <meta
           property="og:image"
-          content="https://@ui/components.so/img/share-rs.png"
+          content="https://ui.dropincs.com/img/share-rs.png"
         />
         <meta name="twitter:card" content="summary_large_image" />
 
@@ -79,9 +73,9 @@ const AppWrapper = ({ Component, pageProps }: any) => {
           href={isBrowserDark ? "/favicon.svg" : "/favicon-light.svg"}
         />
 
-        <meta property="og:site_name" content="Reshaped" />
-        <meta property="og:url" content="https://@ui/components.so" />
-        <meta name="twitter:url" content="https://@ui/components.so" />
+        <meta property="og:site_name" content="UI" />
+        <meta property="og:url" content="https://ui.dropincs.com" />
+        <meta name="twitter:url" content="https://ui.dropincs.com" />
         <meta property="og:type" content="website" />
 
         <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -102,14 +96,12 @@ const AppWrapper = ({ Component, pageProps }: any) => {
 
 const App = (props: any) => {
   return (
-    <AuthProvider>
-      <Reshaped
-        theme="@ui/components"
-        toastOptions={{ "bottom-start": { width: "460px" } }}
-      >
-        <AppWrapper {...props} />
-      </Reshaped>
-    </AuthProvider>
+    <UI
+      theme="ui"
+      toastOptions={{ "bottom-start": { width: "460px" } }}
+    >
+      <AppWrapper {...props} />
+    </UI>
   );
 };
 

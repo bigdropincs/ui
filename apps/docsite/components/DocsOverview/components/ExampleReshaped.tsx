@@ -1,16 +1,16 @@
 import React from "react";
 import { Icon } from "@ui/components";
-import IconReshaped from "icons/colored/Reshaped";
+import IconUI from "icons/colored/Reshaped";
 import Example from "./Example";
 
-const ExampleReshaped = () => (
+const ExampleUI = () => (
   <Example
-    title="Reshaped provider"
+    title="UI provider"
     text="Global context provider that provides all of our and your components with a shared context"
     href="/content/docs/utilities/@ui/components"
   >
-    <Icon size={6} svg={IconReshaped} />
+    <Icon size={6} svg={IconUI} />
   </Example>
 );
 
-export default ExampleReshaped;
+export default ExampleUI;

@@ -1,7 +1,0 @@
-{
-  "name": "@ui/cli",
-  "version": "0.0.0",
-  "bin": {
-    "ui": "./bin/cli.js"
-  }
-}
