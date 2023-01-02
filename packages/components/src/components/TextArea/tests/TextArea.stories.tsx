@@ -11,14 +11,10 @@ export const value = () => (
       <TextArea name="Name" placeholder="Enter your name" />
     </Example.Item>
     <Example.Item title="value, uncontrolled">
-      <TextArea
-        name="Name"
-        placeholder="Enter your name"
-        defaultValue="UI"
-      />
+      <TextArea name="Name" placeholder="Enter your name" defaultValue="UIC" />
     </Example.Item>
     <Example.Item title="value, controlled">
-      <TextArea name="Name" placeholder="Enter your name" value="UI" />
+      <TextArea name="Name" placeholder="Enter your name" value="UIC" />
     </Example.Item>
   </Example>
 );
@@ -57,7 +53,7 @@ export const disabled = () => (
         name="Name"
         placeholder="Enter your name"
         disabled
-        value="UI"
+        value="UIC"
       />
     </Example.Item>
   </Example>
