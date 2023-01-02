@@ -1,4 +1,3 @@
-import React from "react";
 import { View, FormControl, TextArea } from "@ui/components";
 import Example from "./Example";
 

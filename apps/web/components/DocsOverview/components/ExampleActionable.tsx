@@ -1,4 +1,3 @@
-import React from "react";
 import { Actionable } from "@ui/components";
 import Example from "./Example";
 

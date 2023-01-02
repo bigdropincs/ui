@@ -1,4 +1,3 @@
-import React from "react";
 import { Image } from "@ui/components";
 import ArticleItem from "./ArticleItem";
 import s from "../Article.module.css";

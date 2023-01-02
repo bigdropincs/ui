@@ -1,4 +1,3 @@
-import React from "react";
 import { ThemeProvider, View, Icon } from "@ui/components";
 import IconBell from "icons/Bell";
 import Example from "./Example";

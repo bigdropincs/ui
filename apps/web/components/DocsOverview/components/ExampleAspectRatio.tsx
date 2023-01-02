@@ -1,4 +1,3 @@
-import React from "react";
 import { AspectRatio, View, Text } from "@ui/components";
 import Example from "./Example";
 

@@ -1,4 +1,3 @@
-import React from "react";
 import { View, Button } from "@ui/components";
 import IconHeart from "icons/Heart";
 import Example from "./Example";

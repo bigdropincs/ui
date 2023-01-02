@@ -1,4 +1,3 @@
-import React from "react";
 import { Text, View, Progress, Card } from "@ui/components";
 import Example from "./Example";
 

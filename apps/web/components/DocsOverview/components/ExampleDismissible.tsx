@@ -1,4 +1,3 @@
-import React from "react";
 import { Dismissible, Placeholder } from "@ui/components";
 import Example from "./Example";
 

@@ -1,4 +1,3 @@
-import React from "react";
 import { ActionBar, View, Button, Text } from "@ui/components";
 import IconCart from "icons/Cart";
 import Example from "./Example";

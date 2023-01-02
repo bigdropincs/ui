@@ -1,4 +1,3 @@
-import React from "react";
 import { MenuItem, View } from "@ui/components";
 import Example from "./Example";
 

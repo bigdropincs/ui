@@ -1,4 +1,3 @@
-import React from "react";
 import { Link } from "@ui/components";
 import IconZap from "icons/Zap";
 import Example from "./Example";

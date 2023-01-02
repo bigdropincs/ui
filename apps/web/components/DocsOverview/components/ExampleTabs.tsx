@@ -1,4 +1,3 @@
-import React from "react";
 import { Tabs } from "@ui/components";
 import Example from "./Example";
 

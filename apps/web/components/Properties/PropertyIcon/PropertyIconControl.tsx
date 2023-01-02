@@ -1,4 +1,3 @@
-import React from "react";
 import { Tabs, Text } from "@ui/components";
 import IconZap from "icons/Zap";
 import IconHeart from "icons/Heart";
