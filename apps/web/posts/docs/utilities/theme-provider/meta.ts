@@ -5,9 +5,9 @@ const meta: DocsMeta = {
   description:
     "Utility to apply themes and color modes to specific page areas.",
   componentImport: 'import { ThemeProvider } from "@ui/components";',
-  typeImport: 'import type { ThemeProviderProps } from "@ui/components";',
-  storybookUrl:
-    "https://@ui/components.so/storybook/?path=/story/utilities-theme",
+  typeImport:
+    'import type { ThemeProviderProps } from "@ui/components";',
+  storybookUrl: "https://ui.dropincs.com/storybook/?path=/story/utilities-theme",
   properties: {
     base: {
       children: {

@@ -5,8 +5,7 @@ const meta: DocsMeta = {
   description: "Wrapper for SVG assets to control their appearance.",
   componentImport: 'import { Icon } from "@ui/components";',
   typeImport: 'import type { IconProps } from "@ui/components";',
-  storybookUrl:
-    "https://@ui/components.so/storybook/?path=/story/utilities-icon",
+  storybookUrl: "https://ui.dropincs.com/storybook/?path=/story/utilities-icon",
   properties: {
     base: {
       svg: {

@@ -6,7 +6,7 @@ const meta: DocsMeta = {
   componentImport: 'import { TextArea } from "@ui/components";',
   typeImport: 'import type { TextAreaProps } from "@ui/components";',
   storybookUrl:
-    "https://@ui/components.so/storybook/?path=/story/components-textarea",
+    "https://ui.dropincs.com/storybook/?path=/story/components-textarea",
   relatedComponents: [
     { name: "Text Field", url: "/content/docs/components/text-field" },
   ],

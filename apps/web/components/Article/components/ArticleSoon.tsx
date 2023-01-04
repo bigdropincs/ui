@@ -14,7 +14,7 @@ const ArticleSoon = (props: { name: string }) => (
         </Text>
         <View.Item gapBefore={6}>
           <Button
-            href="http://newsletter.@ui/components.so"
+            href="http://newsletter.ui.dropincs.com"
             attributes={{ target: "_blank" }}
             color="primary"
             size="large"

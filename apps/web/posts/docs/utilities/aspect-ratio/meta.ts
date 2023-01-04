@@ -6,7 +6,7 @@ const meta: DocsMeta = {
   componentImport: 'import { AspectRatio } from "@ui/components";',
   typeImport: 'import type { AspectRatioProps } from "@ui/components";',
   storybookUrl:
-    "https://@ui/components.so/storybook/?path=/story/utilities-aspectratio",
+    "https://ui.dropincs.com/storybook/?path=/story/utilities-aspectratio",
   relatedComponents: [{ name: "Image", url: "/content/docs/utilities/image" }],
   properties: {
     base: {

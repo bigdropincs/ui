@@ -8,7 +8,7 @@ const meta: DocsMeta = {
   typeImport: 'import type { AvatarProps } from "@ui/components";',
   relatedComponents: [{ name: "Image", url: "/content/docs/utilities/image" }],
   storybookUrl:
-    "https://@ui/components.so/storybook/?path=/story/components-avatar",
+    "https://ui.dropincs.com/storybook/?path=/story/components-avatar",
   properties: {
     base: {
       src: {

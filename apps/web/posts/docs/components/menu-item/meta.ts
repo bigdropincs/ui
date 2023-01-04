@@ -6,7 +6,7 @@ const meta: DocsMeta = {
   componentImport: 'import { MenuItem } from "@ui/components";',
   typeImport: 'import type { MenuItemProps } from "@ui/components";',
   storybookUrl:
-    "https://@ui/components.so/storybook/?path=/story/components-menuitem",
+    "https://ui.dropincs.com/storybook/?path=/story/components-menuitem",
   relatedComponents: [
     { name: "Button", url: "/content/docs/components/button" },
     { name: "Link", url: "/content/docs/components/link" },

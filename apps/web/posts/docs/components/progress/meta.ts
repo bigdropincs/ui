@@ -7,7 +7,7 @@ const meta: DocsMeta = {
   componentImport: 'import { Progress } from "@ui/components";',
   typeImport: 'import type { ProgressProps } from "@ui/components";',
   storybookUrl:
-    "https://@ui/components.so/storybook/?path=/story/components-progress",
+    "https://ui.dropincs.com/storybook/?path=/story/components-progress",
   relatedComponents: [
     { name: "Loader", url: "/content/docs/components/loader" },
   ],

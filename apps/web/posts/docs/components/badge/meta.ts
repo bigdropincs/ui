@@ -6,8 +6,7 @@ const meta: DocsMeta = {
     "Compact element that represents the status of an object or user input.",
   componentImport: 'import { Badge } from "@ui/components";',
   typeImport: 'import type { BadgeProps } from "@ui/components";',
-  storybookUrl:
-    "https://@ui/components.so/storybook/?path=/story/components-badge",
+  storybookUrl: "https://ui.dropincs.com/storybook/?path=/story/components-badge",
   properties: {
     base: {
       children: {

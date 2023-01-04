@@ -6,8 +6,7 @@ const meta: DocsMeta = {
     "Interactive text element used for navigation within the text paragraphs.",
   componentImport: 'import { Link } from "@ui/components";',
   typeImport: 'import type { LinkProps } from "@ui/components";',
-  storybookUrl:
-    "https://@ui/components.so/storybook/?path=/story/components-link",
+  storybookUrl: "https://ui.dropincs.com/storybook/?path=/story/components-link",
   relatedComponents: [
     { name: "Button", url: "/content/docs/components/button" },
     { name: "Menu Item", url: "/content/docs/components/menu-item" },

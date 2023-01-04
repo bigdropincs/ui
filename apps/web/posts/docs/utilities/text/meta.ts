@@ -6,8 +6,7 @@ const meta: DocsMeta = {
     "Utility to apply typography styles responsively based on the viewport size.",
   componentImport: 'import { Text } from "@ui/components";',
   typeImport: 'import type { TextProps } from "@ui/components";',
-  storybookUrl:
-    "https://@ui/components.so/storybook/?path=/story/utilities-text",
+  storybookUrl: "https://ui.dropincs.com/storybook/?path=/story/utilities-text",
   properties: {
     base: {
       children: {

@@ -7,7 +7,7 @@ const meta: DocsMeta = {
   componentImport: 'import { Loader } from "@ui/components";',
   typeImport: 'import type { LoaderProps } from "@ui/components";',
   storybookUrl:
-    "https://@ui/components.so/storybook/?path=/story/components-loader",
+    "https://ui.dropincs.com/storybook/?path=/story/components-loader",
   properties: {
     base: {
       size: {

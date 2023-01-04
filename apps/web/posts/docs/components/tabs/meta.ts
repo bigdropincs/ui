@@ -5,8 +5,7 @@ const meta: DocsMeta = {
   description: "Navigation between multiple pages or content sections.",
   componentImport: 'import { Tabs } from "@ui/components";',
   typeImport: 'import type { TabsProps } from "@ui/components";',
-  storybookUrl:
-    "https://@ui/components.so/storybook/?path=/story/components-tabs",
+  storybookUrl: "https://ui.dropincs.com/storybook/?path=/story/components-tabs",
   properties: {
     base: {
       children: {

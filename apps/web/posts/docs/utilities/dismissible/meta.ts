@@ -7,7 +7,7 @@ const meta: DocsMeta = {
   componentImport: 'import { Dismissible } from "@ui/components";',
   typeImport: 'import type { DismissibleProps } from "@ui/components";',
   storybookUrl:
-    "https://@ui/components.so/storybook/?path=/story/utilities-dismissible",
+    "https://ui.dropincs.com/storybook/?path=/story/utilities-dismissible",
   properties: {
     base: {
       children: {

@@ -7,8 +7,7 @@ const meta: DocsMeta = {
   componentImport: 'import { View } from "@ui/components";',
   typeImport:
     'import type { ViewProps, ViewItemProps } from "@ui/components";',
-  storybookUrl:
-    "https://@ui/components.so/storybook/?path=/story/utilities-view",
+  storybookUrl: "https://ui.dropincs.com/storybook/?path=/story/utilities-view",
   properties: {
     base: {
       children: {

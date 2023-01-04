@@ -11,7 +11,7 @@ const meta: DocsMeta = {
     { name: "Actionable", url: "/content/docs/utilities/actionable" },
   ],
   storybookUrl:
-    "https://@ui/components.so/storybook/?path=/story/components-button",
+    "https://ui.dropincs.com/storybook/?path=/story/components-button",
   properties: {
     base: {
       children: {

@@ -6,7 +6,7 @@ const meta: DocsMeta = {
   componentImport: 'import { DropdownMenu } from "@ui/components";',
   typeImport: 'import type { DropdownMenuProps } from "@ui/components";',
   storybookUrl:
-    "https://@ui/components.so/storybook/?path=/story/components-dropdownmenu",
+    "https://ui.dropincs.com/storybook/?path=/story/components-dropdownmenu",
   relatedComponents: [
     { name: "Popover", url: "/content/docs/components/popover" },
     { name: "Select", url: "/content/docs/components/select" },

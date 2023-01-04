@@ -6,7 +6,7 @@ const meta: DocsMeta = {
   componentImport: 'import { TextField } from "@ui/components";',
   typeImport: 'import type { TextFieldProps } from "@ui/components";',
   storybookUrl:
-    "https://@ui/components.so/storybook/?path=/story/components-textfield",
+    "https://ui.dropincs.com/storybook/?path=/story/components-textfield",
   relatedComponents: [
     { name: "Text Area", url: "/content/docs/components/text-area" },
   ],
@@ -28,7 +28,7 @@ const meta: DocsMeta = {
       },
       placeholder: {
         type: ControlType.string,
-        control: { defaultValue: "hello@@ui/components.so" },
+        control: { defaultValue: "hello@ui.dropincs.com" },
       },
       size: {
         type: ControlType.enum,

@@ -6,8 +6,7 @@ const meta: DocsMeta = {
     "Utility that lets you hide content responsively with server-side rendering support.",
   componentImport: 'import { Hidden } from "@ui/components";',
   typeImport: 'import type { HiddenProps } from "@ui/components";',
-  storybookUrl:
-    "https://@ui/components.so/storybook/?path=/story/utilities-hidden",
+  storybookUrl: "https://ui.dropincs.com/storybook/?path=/story/utilities-hidden",
   properties: {
     base: {
       children: {

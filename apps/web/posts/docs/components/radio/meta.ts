@@ -7,8 +7,7 @@ const meta: DocsMeta = {
   componentImport: 'import { Radio, RadioGroup } from "@ui/components";',
   typeImport:
     'import type { RadioProps, RadioGroupProps } from "@ui/components";',
-  storybookUrl:
-    "https://@ui/components.so/storybook/?path=/story/components-radio",
+  storybookUrl: "https://ui.dropincs.com/storybook/?path=/story/components-radio",
   relatedComponents: [
     { name: "Checkbox", url: "/content/docs/components/checkbox" },
     { name: "Switch", url: "/content/docs/components/switch" },

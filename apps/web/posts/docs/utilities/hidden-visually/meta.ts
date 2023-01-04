@@ -8,7 +8,7 @@ const meta: DocsMeta = {
   typeImport:
     'import type { HiddenVisuallyProps } from "@ui/components";',
   storybookUrl:
-    "https://@ui/components.so/storybook/?path=/story/utilities-hiddenvisually",
+    "https://ui.dropincs.com/storybook/?path=/story/utilities-hiddenvisually",
   properties: {
     base: {
       children: {

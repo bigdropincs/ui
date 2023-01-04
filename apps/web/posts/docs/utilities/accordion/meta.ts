@@ -6,7 +6,7 @@ const meta: DocsMeta = {
   componentImport: 'import { Accordion } from "@ui/components";',
   typeImport: 'import type { AccordionProps } from "@ui/components";',
   storybookUrl:
-    "https://@ui/components.so/storybook/?path=/story/utilities-accordion",
+    "https://ui.dropincs.com/storybook/?path=/story/utilities-accordion",
   relatedComponents: [{ name: "View", url: "/content/docs/utilities/view" }],
   properties: {
     base: {

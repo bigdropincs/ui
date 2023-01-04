@@ -6,7 +6,7 @@ const meta: DocsMeta = {
   componentImport: 'import { Divider } from "@ui/components";',
   typeImport: 'import type { DividerProps } from "@ui/components";',
   storybookUrl:
-    "https://@ui/components.so/storybook/?path=/story/components-divider",
+    "https://ui.dropincs.com/storybook/?path=/story/components-divider",
   relatedComponents: [{ name: "View", url: "/content/docs/utilities/view" }],
   properties: {
     base: {

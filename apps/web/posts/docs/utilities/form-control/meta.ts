@@ -8,7 +8,7 @@ const meta: DocsMeta = {
     'import { FormControl, useFormControl } from "@ui/components";',
   typeImport: 'import type { FormControlProps } from "@ui/components";',
   storybookUrl:
-    "https://@ui/components.so/storybook/?path=/story/utilities-formcontrol",
+    "https://ui.dropincs.com/storybook/?path=/story/utilities-formcontrol",
   properties: {
     base: {
       children: {

@@ -6,8 +6,7 @@ const meta: DocsMeta = {
     "Container appearing in front of the main content to provide critical information or an actionable piece of content.",
   componentImport: 'import { Modal } from "@ui/components";',
   typeImport: 'import type { ModalProps } from "@ui/components";',
-  storybookUrl:
-    "https://@ui/components.so/storybook/?path=/story/components-modal",
+  storybookUrl: "https://ui.dropincs.com/storybook/?path=/story/components-modal",
   relatedComponents: [
     { name: "Backdrop", url: "/content/docs/utilities/backdrop" },
   ],

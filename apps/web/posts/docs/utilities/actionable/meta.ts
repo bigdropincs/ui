@@ -6,7 +6,7 @@ const meta: DocsMeta = {
   componentImport: 'import { Actionable } from "@ui/components";',
   typeImport: 'import type { ActionableProps } from "@ui/components";',
   storybookUrl:
-    "https://@ui/components.so/storybook/?path=/story/utilities-actionable",
+    "https://ui.dropincs.com/storybook/?path=/story/utilities-actionable",
   relatedComponents: [
     { name: "Button", url: "/content/docs/components/button" },
     { name: "Link", url: "/content/docs/components/link" },

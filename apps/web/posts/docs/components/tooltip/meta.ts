@@ -6,7 +6,7 @@ const meta: DocsMeta = {
   componentImport: 'import { Tooltip } from "@ui/components";',
   typeImport: 'import type { TooltipProps } from "@ui/components";',
   storybookUrl:
-    "https://@ui/components.so/storybook/?path=/story/components-tooltip",
+    "https://ui.dropincs.com/storybook/?path=/story/components-tooltip",
   relatedComponents: [
     { name: "Popover", url: "/content/docs/components/popover" },
   ],

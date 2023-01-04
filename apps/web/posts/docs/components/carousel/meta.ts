@@ -8,7 +8,7 @@ const meta: DocsMeta = {
   typeImport:
     'import type { CarouselProps, CarouselInstanceRef } from "@ui/components";',
   storybookUrl:
-    "https://@ui/components.so/storybook/?path=/story/components-carousel",
+    "https://ui.dropincs.com/storybook/?path=/story/components-carousel",
   properties: {
     base: {
       children: { type: ControlType.slot, control: { ignore: true } },

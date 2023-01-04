@@ -6,7 +6,7 @@ const meta: DocsMeta = {
   componentImport: 'import { Select } from "@ui/components";',
   typeImport: 'import type { SelectProps } from "@ui/components";',
   storybookUrl:
-    "https://@ui/components.so/storybook/?path=/story/components-select",
+    "https://ui.dropincs.com/storybook/?path=/story/components-select",
   relatedComponents: [
     { name: "Checkbox", url: "/content/docs/components/checkbox" },
     { name: "Switch", url: "/content/docs/components/switch" },

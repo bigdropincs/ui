@@ -6,7 +6,7 @@ const meta: DocsMeta = {
   componentImport: 'import { Switch } from "@ui/components";',
   typeImport: 'import type { SwitchProps } from "@ui/components";',
   storybookUrl:
-    "https://@ui/components.so/storybook/?path=/story/components-switch",
+    "https://ui.dropincs.com/storybook/?path=/story/components-switch",
   relatedComponents: [
     { name: "Checkbox", url: "/content/docs/components/checkbox" },
     { name: "Radio", url: "/content/docs/components/radio" },

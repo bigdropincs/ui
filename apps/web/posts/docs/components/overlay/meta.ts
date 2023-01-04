@@ -7,7 +7,7 @@ const meta: DocsMeta = {
   componentImport: 'import { Overlay } from "@ui/components";',
   typeImport: 'import type { OverlayProps } from "@ui/components";',
   storybookUrl:
-    "https://@ui/components.so/storybook/?path=/story/components-overlay",
+    "https://ui.dropincs.com/storybook/?path=/story/components-overlay",
   relatedComponents: [{ name: "Image", url: "/content/docs/utilities/image" }],
   properties: {
     base: {

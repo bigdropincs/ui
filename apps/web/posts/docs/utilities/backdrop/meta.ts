@@ -7,7 +7,7 @@ const meta: DocsMeta = {
   componentImport: 'import { Backdrop } from "@ui/components";',
   typeImport: 'import type { BackdropProps } from "@ui/components";',
   storybookUrl:
-    "https://@ui/components.so/storybook/?path=/story/utilities-backdrop",
+    "https://ui.dropincs.com/storybook/?path=/story/utilities-backdrop",
   relatedComponents: [{ name: "Modal", url: "/content/docs/components/modal" }],
   properties: {
     base: {

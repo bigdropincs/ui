@@ -10,10 +10,7 @@ const ExampleTextField = () => (
     <View width="180px" maxWidth="100%">
       <FormControl>
         <FormControl.Label>Your email</FormControl.Label>
-        <TextField
-          name="preview"
-          placeholder="hello@@ui/components.so"
-        />
+        <TextField name="preview" placeholder="hello@ui.dropincs.com" />
       </FormControl>
     </View>
   </Example>

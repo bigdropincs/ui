@@ -7,8 +7,7 @@ const meta: DocsMeta = {
   componentImport: 'import { Card } from "@ui/components";',
   typeImport: 'import type { CardProps } from "@ui/components";',
   relatedComponents: [{ name: "View", url: "/content/docs/utilities/view" }],
-  storybookUrl:
-    "https://@ui/components.so/storybook/?path=/story/components-card",
+  storybookUrl: "https://ui.dropincs.com/storybook/?path=/story/components-card",
   properties: {
     base: {
       children: { type: ControlType.slot, control: { defaultValue: true } },
