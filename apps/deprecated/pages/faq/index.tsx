@@ -86,9 +86,9 @@ const FAQRoute = () => {
             <FAQItem title="What are the UI usage restrictions?">
               You can&apos;t use UI for redistributing our components and
               assets as a different package. This includes design systems,
-              component libraries or tools that are providing access to UI
-              package assets without purchasing UI license. You can find
-              more information about this in our&nbsp;
+              component libraries or tools that are providing access to
+              UI package assets without purchasing UI license. You
+              can find more information about this in our&nbsp;
               <NextLink href="/content/license" passHref>
                 <Link attributes={{ target: "_blank" }}>license agreement</Link>
               </NextLink>
