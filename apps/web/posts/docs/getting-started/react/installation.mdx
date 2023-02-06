@@ -80,11 +80,11 @@ import "@ui/components/theme.css";
 
 const App = () => {
   return (
-    <UI theme="ui">
+    <UIC theme="ui">
       <Container width="652px">
         <Button href="/">Get started</Button>
       </Container>
-    </UI>
+    </UIC>
   );
 };
 ```
@@ -123,14 +123,14 @@ Check detailed guides for their setup in the Integrations sections or look direc
 
 ## Server side rendering
 
-To avoid style differences between server and browser rendering, add the default `dir` value for RTL/LTR and the `data-ui-theme` attribute on the body element.
+To avoid style differences between server and browser rendering, add the default `dir` value for RTL/LTR and the `data-uic-theme` attribute on the body element.
 
 ```code
 // RTL with light mode
-<body dir="rtl" data-ui-theme="ui-light">
+<body dir="rtl" data-uic-theme="ui-light">
 
 // LTR with dark mode
-<body data-ui-theme="@ui/components-dark">
+<body data-uic-theme="@ui/components-dark">
 ```
 
 ## Source code

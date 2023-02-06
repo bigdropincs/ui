@@ -43,13 +43,13 @@ const ThemeSwitch = () => {
 
 addDecorator((story) => (
   <React.StrictMode>
-    <UI
+    <UIC
       theme="ui"
       toastOptions={{ "bottom-start": { width: 440, expanded: true } }}
     >
       <View padding={4}>{story()}</View>
       <ThemeSwitch />
-    </UI>
+    </UIC>
   </React.StrictMode>
 ));
 

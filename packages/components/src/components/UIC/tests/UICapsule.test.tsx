@@ -2,7 +2,7 @@ import React from "react";
 import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import MatchMediaMock from "jest-matchmedia-mock";
-import UI from "components/UI";
+import UIC from "components/UIC";
 
 // Render is used in every test because otherwise matchMedia mock is failing
 let matchMedia: MatchMediaMock;
@@ -11,7 +11,7 @@ const fixtures = {
   content: "Content",
 };
 
-describe("Utilities/UI", () => {
+describe("Utilities/UIC", () => {
   beforeAll(() => {
     matchMedia = new MatchMediaMock();
   });
@@ -21,34 +21,34 @@ describe("Utilities/UI", () => {
   });
 
   it("renders children", () => {
-    render(<UI theme="ui">{fixtures.content}</UI>);
+    render(<UIC theme="ui">{fixtures.content}</UIC>);
 
     expect(screen.getByText(fixtures.content)).toBeInTheDocument();
   });
 
   it("applies RTL to html", () => {
-    render(<UI theme="ui" defaultRTL />);
+    render(<UIC theme="ui" defaultRTL />);
 
     expect(document.body).toHaveAttribute("dir", "rtl");
   });
 
   it("applies light theme", () => {
-    render(<UI theme="ui" />);
+    render(<UIC theme="ui" />);
 
-    const theme = document.body.getAttribute("data-ui-theme");
+    const theme = document.body.getAttribute("data-uic-theme");
     expect(theme).toEqual("ui-light");
   });
 
   it("applies dark theme", () => {
-    render(<UI theme="ui" defaultColorMode="dark" />);
+    render(<UIC theme="ui" defaultColorMode="dark" />);
 
-    const theme = document.body.getAttribute("data-ui-theme");
+    const theme = document.body.getAttribute("data-uic-theme");
     expect(theme).toEqual("ui-dark");
   });
 
   it("applies keyboard mode", async () => {
     const attribute = "data-rs-keyboard";
-    render(<UI theme="ui" />);
+    render(<UIC theme="ui" />);
 
     expect(document.body).not.toHaveAttribute(attribute);
     await userEvent.keyboard("{Tab}");

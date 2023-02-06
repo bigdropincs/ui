@@ -7,7 +7,7 @@ import { UIC } from "@ui/components";
 import "@ui/components/theme.css";
 
 const App = () => {
-  return <UI theme="ui">My application</UI>;
+  return <UIC theme="ui">My application</UIC>;
 };
 ```
 
@@ -28,9 +28,9 @@ import "@ui/components/theme.css";
 
 const App = () => {
   return (
-    <UI theme="ui" defaultColorMode="dark">
+    <UIC theme="ui" defaultColorMode="dark">
       My application
-    </UI>
+    </UIC>
   );
 };
 ```
@@ -49,7 +49,7 @@ UIC supports RTL text direction and provides a hook to change that dynamically f
 UIC component serves as an entry point to define the default value used in the hook later.
 
 ```code
-<UI defaultRTL={true} />
+<UIC defaultRTL={true} />
 ```
 
 <Grid>

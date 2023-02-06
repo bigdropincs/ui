@@ -1,4 +1,4 @@
-/** @type {import('@ui/components').UIConfig} */
+/** @type {import('@ui/components').UICConfig} */
 const config = {
   themeFragments: {
     twitter: {
