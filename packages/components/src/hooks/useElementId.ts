@@ -1,13 +1,13 @@
 import React from "react";
-import { UICIdContext } from "../components/UIC";
-import useIsomorphicLayoutEffect from "../hooks/useIsomorphicLayoutEffect";
+import { UIIdContext } from "components/UI";
+import useIsomorphicLayoutEffect from "hooks/useIsomorphicLayoutEffect";
 
 const createId = (counter: number) => {
   return `__ui-${counter}`;
 };
 
 const useElementId = (id?: string): string => {
-  const idRef = React.useContext(UICIdContext);
+  const idRef = React.useContext(UIIdContext);
   const [generatedId, setGeneratedId] = React.useState(createId(0));
 
   // SSR - set all ids to 0

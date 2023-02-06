@@ -1,7 +1,7 @@
 import React from "react";
 import { render, screen, fireEvent } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import UIC from "components/UIC";
+import UI from "components/UI";
 import Button from "components/Button";
 import { useToast } from "components/Toast";
 import IconZap from "icons/Zap";
@@ -46,9 +46,9 @@ describe("Components/Toast", () => {
     };
 
     render(
-      <UIC theme="ui">
+      <UI theme="ui">
         <Component />
-      </UIC>
+      </UI>
     );
 
     const elButton = screen.getByRole("button");
@@ -101,9 +101,9 @@ describe("Components/Toast", () => {
     };
 
     render(
-      <UIC theme="ui">
+      <UI theme="ui">
         <Component />
-      </UIC>
+      </UI>
     );
 
     const elButton = screen.getByRole("button");
@@ -146,9 +146,9 @@ describe("Components/Toast", () => {
     };
 
     render(
-      <UIC theme="ui">
+      <UI theme="ui">
         <Component />
-      </UIC>
+      </UI>
     );
 
     const elButton = screen.getByRole("button");

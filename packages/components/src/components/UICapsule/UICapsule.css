@@ -70,9 +70,9 @@ label {
   }
 }
 
-[data-uic-no-transition] *,
-[data-uic-no-transition] *:before,
-[data-uic-no-transition] *:after {
+[data-ui-no-transition] *,
+[data-ui-no-transition] *:before,
+[data-ui-no-transition] *:after {
   transition: none !important;
 }
 

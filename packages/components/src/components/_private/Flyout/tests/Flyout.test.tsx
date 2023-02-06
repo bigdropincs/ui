@@ -2,6 +2,7 @@ import React from "react";
 import { render, screen, waitFor } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import Flyout from "components/_private/Flyout/index";
+import UI from "components/UI";
 
 const fixtures = {
   triggerText: "Button",
@@ -14,16 +15,18 @@ describe("Flyout", () => {
     const handleClose = jest.fn();
 
     render(
-      <Flyout triggerType="click" onOpen={handleOpen} onClose={handleClose}>
-        <Flyout.Trigger>
-          {(attributes) => (
-            <button type="button" {...attributes}>
-              {fixtures.triggerText}
-            </button>
-          )}
-        </Flyout.Trigger>
-        <Flyout.Content>{fixtures.content}</Flyout.Content>
-      </Flyout>
+      <UI>
+        <Flyout triggerType="click" onOpen={handleOpen} onClose={handleClose}>
+          <Flyout.Trigger>
+            {(attributes) => (
+              <button type="button" {...attributes}>
+                {fixtures.triggerText}
+              </button>
+            )}
+          </Flyout.Trigger>
+          <Flyout.Content>{fixtures.content}</Flyout.Content>
+        </Flyout>
+      </UI>
     );
 
     const button = screen.getByRole("button");
@@ -52,16 +55,18 @@ describe("Flyout", () => {
     const handleClose = jest.fn();
 
     render(
-      <Flyout triggerType="hover" onOpen={handleOpen} onClose={handleClose}>
-        <Flyout.Trigger>
-          {(attributes) => (
-            <button type="button" {...attributes}>
-              {fixtures.triggerText}
-            </button>
-          )}
-        </Flyout.Trigger>
-        <Flyout.Content>{fixtures.content}</Flyout.Content>
-      </Flyout>
+      <UI>
+        <Flyout triggerType="hover" onOpen={handleOpen} onClose={handleClose}>
+          <Flyout.Trigger>
+            {(attributes) => (
+              <button type="button" {...attributes}>
+                {fixtures.triggerText}
+              </button>
+            )}
+          </Flyout.Trigger>
+          <Flyout.Content>{fixtures.content}</Flyout.Content>
+        </Flyout>
+      </UI>
     );
 
     const button = screen.getByRole("button");

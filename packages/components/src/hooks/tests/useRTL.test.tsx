@@ -1,7 +1,7 @@
 import React from "react";
 import { act } from "react-dom/test-utils";
 import { render } from "@testing-library/react";
-import UIC from "components/UIC";
+import UI from "components/UI";
 import useRTL from "hooks/useRTL";
 
 const Component = () => {
@@ -17,16 +17,16 @@ const Component = () => {
 describe("useRTL", () => {
   test("switches to RTL", () => {
     render(
-      <UIC theme="ui">
+      <UI theme="ui">
         <Component />
-      </UIC>
+      </UI>
     );
 
     expect(document.body).toHaveAttribute("dir", "rtl");
   });
 
   test("defaults to RTL", () => {
-    render(<UIC theme="ui" defaultRTL />);
+    render(<UI theme="ui" defaultRTL />);
 
     expect(document.body).toHaveAttribute("dir", "rtl");
   });

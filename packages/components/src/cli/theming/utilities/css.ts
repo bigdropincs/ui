@@ -55,8 +55,8 @@ export const variablesTemplate = (
   Object.entries(filteredTokens).forEach(([type, tokens]) => {
     const selector =
       type === "root"
-        ? `[data-uic-theme="${themeName}-light"], [data-uic-theme="${themeName}-dark"]`
-        : `[data-uic-theme="${themeName}-${type}"]`;
+        ? `[data-ui-theme="${themeName}-light"], [data-ui-theme="${themeName}-dark"]`
+        : `[data-ui-theme="${themeName}-${type}"]`;
 
     code += `
 			${selector} {
