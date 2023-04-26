@@ -30,7 +30,7 @@ const AppWrapper = ({ Component, pageProps }: any) => {
   }, []);
 
   const description =
-    "UI implements components from real-world design systems under a single interface.";
+    "UI is a museum of components from real-world design systems.";
 
   return (
     <>
