@@ -224,4 +224,8 @@ const LikeButton = () => {
   );
 };
 
-export default LikeButton;
+const Usage = () => {
+  return <LikeButton />;
+};
+
+export default Usage;
