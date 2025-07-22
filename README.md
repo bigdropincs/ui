@@ -1,3 +1,3 @@
 # UI
 
-A curated collection of components
+A curated collection of components that spark joy
