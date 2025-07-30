@@ -1,6 +1,6 @@
 {
   "name": "ASCII Renderer",
-  "description": "A component that renders text as ASCII art",
+  "description": "Take any 3D model and render it as ASCII art",
   "coverUrl": "https://sioqclveutcbhiqpzosv.supabase.co/storage/v1/object/public/ui//ascii.mp4",
   "coverType": "video",
   "tags": ["Background"],
