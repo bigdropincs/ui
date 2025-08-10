@@ -10,8 +10,7 @@ const Page = () => {
           crafted, animations that feel natural, and interactions that solve
           problems with elegance.
         </p>
-        <p>This is that collection as open source, copy pasteable code.</p>
-        <p></p>
+        <p>This is that collection as open source, copy paste-able code.</p>
       </div>
     </main>
   );
