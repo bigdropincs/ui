@@ -1,6 +1,8 @@
 {
   "name": "Background Pixel Stars",
   "description": "",
+  "coverUrl": "https://sioqclveutcbhiqpzosv.supabase.co/storage/v1/object/public/ui/background-pixel-stars/background-pixel-stars.mp4",
+  "coverType": "video",
   "tags": [],
   "authors": [{ "name": "bigdropincs", "url": "https://x.com/bigdropincs" }]
 }
