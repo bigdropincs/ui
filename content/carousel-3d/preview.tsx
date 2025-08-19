@@ -3,17 +3,17 @@ import React from "react";
 import { ImageCarousel, ImageCarouselCanvas } from "./source";
 
 const rootUrl =
-  "https://sioqclveutcbhiqpzosv.supabase.co/storage/v1/object/public/ui/card-stack-1";
+  "https://sioqclveutcbhiqpzosv.supabase.co/storage/v1/object/public/ui/carousel-3d";
 
 const cards = [
-  { src: `${rootUrl}/uic.webp`, href: "https://ui.dropincs.com" },
-  { src: `${rootUrl}/kyh.webp`, href: "https://big.dropincs.com" },
-  { src: `${rootUrl}/tc.webp`, href: "https://tc.big.dropincs.com" },
-  { src: `${rootUrl}/vg.webp`, href: "https://vibedgames.com" },
-  { src: `${rootUrl}/found.webp`, href: "https://founding.so" },
-  { src: `${rootUrl}/init.webp`, href: "https://init.big.dropincs.com" },
-  { src: `${rootUrl}/data.webp`, href: "https://dataembed.com`" },
-  { src: `${rootUrl}/ys.webp`, href: "https://yourssincerely.org" },
+  { src: `${rootUrl}/1.webp` },
+  { src: `${rootUrl}/2.webp` },
+  { src: `${rootUrl}/3.webp` },
+  { src: `${rootUrl}/4.webp` },
+  { src: `${rootUrl}/5.webp` },
+  { src: `${rootUrl}/6.webp` },
+  { src: `${rootUrl}/7.webp` },
+  { src: `${rootUrl}/8.webp` },
 ];
 
 const Preview = () => {
