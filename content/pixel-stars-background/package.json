@@ -1,9 +1,13 @@
 {
-  "name": "@ui/ios-header-menu",
+  "name": "@ui/pixel-stars-background",
   "version": "0.1.0",
   "private": true,
   "type": "module",
   "scripts": {
     "clean": "git clean -xdf .cache .turbo dist node_modules"
+  },
+  "dependencies": {
+    "react": "*",
+    "react-dom": "*"
   }
 }

@@ -15,7 +15,7 @@ const Cell = ({ gridIndex }: GridItemConfig) => (
   >
     <img
       className="pointer-events-none size-20"
-      src={`https://sioqclveutcbhiqpzosv.supabase.co/storage/v1/object/public/ui/blueprint/%20${(gridIndex % 100) + 1}.svg`}
+      src={`https://sioqclveutcbhiqpzosv.supabase.co/storage/v1/object/public/ui/illustrations/blueprint/%20${(gridIndex % 100) + 1}.svg`}
     />
   </motion.div>
 );
