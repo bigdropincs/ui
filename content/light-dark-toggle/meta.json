@@ -1,5 +1,7 @@
 {
   "name": "Light/Dark Toggle",
   "description": "Toggle between light and dark mode",
+  "coverUrl": "https://sioqclveutcbhiqpzosv.supabase.co/storage/v1/object/public/ui/light-dark-toggle/light-dark-toggle.mp4",
+  "coverType": "video",
   "tags": []
 }
