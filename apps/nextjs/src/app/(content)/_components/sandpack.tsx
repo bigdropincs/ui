@@ -220,7 +220,6 @@ export const initializeSandpack = async (
       externalResources: [
         "https://sioqclveutcbhiqpzosv.supabase.co/storage/v1/object/public/ui/tailwind.js",
       ],
-      showLoadingScreen: true,
       showOpenInCodeSandbox: false,
     },
   );
