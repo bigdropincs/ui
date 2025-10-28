@@ -2,5 +2,9 @@
   "name": "Line Chart",
   "coverUrl": "https://sioqclveutcbhiqpzosv.supabase.co/storage/v1/object/public/ui/line-chart/line-chart.mp4",
   "coverType": "video",
-  "tags": ["finance", "minimal", "effects"]
+  "tags": ["finance", "minimal", "effects"],
+  "defaultSize": "full",
+  "type": "remote",
+  "iframeUrl": "https://uscovid19.dropincs.com/",
+  "sourceUrl": "https://github.com/bigdropincs"
 }
