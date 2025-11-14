@@ -205,7 +205,7 @@ export const buildShadcnRegistryItem = (component: LocalContentComponent) => {
         type: "registry:file" as const,
         path: filePath,
         content: sourceCode,
-        target: `/ui/${component.slug}${filePath}`,
+        target: `ui/${component.slug}${filePath}`,
       }),
     ),
   };
