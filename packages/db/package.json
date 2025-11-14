@@ -32,7 +32,7 @@
     "@kyh/prettier-config": "catalog:",
     "@repo/tsconfig": "workspace:*",
     "@types/react": "catalog:",
-    "drizzle-kit": "^0.31.6",
+    "drizzle-kit": "^0.31.7",
     "eslint": "catalog:",
     "prettier": "catalog:",
     "typescript": "catalog:"
