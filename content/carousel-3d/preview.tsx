@@ -1,6 +1,6 @@
 import React from "react";
 
-import { ImageCarousel, ImageCarouselCanvas } from "./source";
+import { ImageCarousel, ImageCarouselCanvas } from "./carousel-3d";
 
 const rootUrl =
   "https://sioqclveutcbhiqpzosv.supabase.co/storage/v1/object/public/ui/carousel-3d";
