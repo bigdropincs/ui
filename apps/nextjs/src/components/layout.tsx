@@ -786,7 +786,7 @@ export const Footer = ({ className }: { className?: string }) => {
         className,
       )}
     >
-      <p className="text-sm whitespace-nowrap lg:px-6">©2025 bigdropincs</p>
+      <p className="text-sm whitespace-nowrap lg:px-6">©2026 bigdropincs</p>
       <div className="flex flex-wrap justify-center px-6 lg:w-full">
         <FooterLink href="/about">About</FooterLink>
         <FooterLink href="/inspiration">Inspiration</FooterLink>
