@@ -1,7 +1,7 @@
 {
   "name": "Resizable Sidebar",
   "description": "A shadcn-inspired application sidebar with a draggable resize handle.",
-  "coverUrl": "",
+  "coverUrl": "https://sioqclveutcbhiqpzosv.supabase.co/storage/v1/object/public/ui/resizable-sidebar/resizable-sidebar.mp4",
   "coverType": "video",
   "tags": ["layout", "sidebar"]
 }
