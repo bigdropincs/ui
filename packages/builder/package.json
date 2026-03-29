@@ -21,6 +21,5 @@
     "@repo/tsconfig": "workspace:*",
     "tsx": "^4.21.0",
     "typescript": "catalog:"
-  },
-  "prettier": "@kyh/prettier-config"
+  }
 }
