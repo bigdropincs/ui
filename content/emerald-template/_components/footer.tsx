@@ -1,5 +1,5 @@
-import React from "react";
 
+import { type ComponentType, type ReactNode, type SVGProps } from "react";
 import { Logo } from "./logo";
 import { WaitlistForm } from "./waitlist-form";
 
@@ -59,7 +59,7 @@ export const Footer = () => {
 };
 
 
-const GitHubIcon = (props: React.SVGProps<SVGSVGElement>) => {
+const GitHubIcon = (props: SVGProps<SVGSVGElement>) => {
   return (
     <svg viewBox="0 0 20 20" aria-hidden="true" {...props}>
       <path
@@ -77,8 +77,8 @@ const SocialLink = ({
   children,
 }: {
   href: string;
-  icon: React.ComponentType<React.SVGProps<SVGSVGElement>>;
-  children: React.ReactNode;
+  icon: ComponentType<SVGProps<SVGSVGElement>>;
+  children: ReactNode;
 }) => {
   return (
     <a href={href} className="group">
