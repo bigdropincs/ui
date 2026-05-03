@@ -28,6 +28,7 @@
     "@ui/background-shapes": "workspace:*",
     "@ui/card-stack": "workspace:*",
     "@ui/carousel-3d": "workspace:*",
+    "@ui/dynamic-island": "workspace:*",
     "@ui/expanding-header-menu": "workspace:*",
     "@ui/feed": "workspace:*",
     "@ui/filter-bar": "workspace:*",
