@@ -45,6 +45,7 @@
     "@ui/snail-timer": "workspace:*",
     "@ui/spinner-pixel-grid": "workspace:*",
     "@ui/spreadsheet": "workspace:*",
+    "@ui/tesla-climate": "workspace:*",
     "@ui/tooltip-grid": "workspace:*",
     "@ui/voice-dictator": "workspace:*",
     "@ui/wireframe-orb": "workspace:*",
