@@ -9,9 +9,6 @@ catalogs:
     '@base-ui/react':
       specifier: ^1.6.0
       version: 1.6.0
-    '@repo/tsconfig':
-      specifier: ^1.1.14
-      version: 1.1.14
     '@tailwindcss/postcss':
       specifier: ^4.3.2
       version: 4.3.2
@@ -166,8 +163,8 @@ importers:
         version: 4.4.3
     devDependencies:
       '@repo/tsconfig':
-        specifier: 'catalog:'
-        version: 1.1.14
+        specifier: workspace:*
+        version: link:../../packages/tsconfig
       '@tailwindcss/postcss':
         specifier: 'catalog:'
         version: 4.3.2
@@ -903,8 +900,8 @@ importers:
         version: 4.4.3
     devDependencies:
       '@repo/tsconfig':
-        specifier: 'catalog:'
-        version: 1.1.14
+        specifier: workspace:*
+        version: link:../tsconfig
       '@types/node':
         specifier: ^26.1.1
         version: 26.1.1
@@ -934,8 +931,8 @@ importers:
         version: 19.2.7
     devDependencies:
       '@repo/tsconfig':
-        specifier: 'catalog:'
-        version: 1.1.14
+        specifier: workspace:*
+        version: link:../tsconfig
       '@types/react':
         specifier: 'catalog:'
         version: 19.2.17
@@ -945,6 +942,8 @@ importers:
       typescript:
         specifier: 'catalog:'
         version: 6.0.3
+
+  packages/tsconfig: {}
 
   packages/ui:
     dependencies:
@@ -1004,8 +1003,8 @@ importers:
         version: 3.25.76
     devDependencies:
       '@repo/tsconfig':
-        specifier: 'catalog:'
-        version: 1.1.14
+        specifier: workspace:*
+        version: link:../tsconfig
       '@tailwindcss/postcss':
         specifier: 'catalog:'
         version: 4.3.2
@@ -2551,7 +2550,6 @@ packages:
 
   '@jridgewell/trace-mapping@0.3.31':
     resolution: {integrity: sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw==}
-
 
   '@libsql/client@0.17.4':
     resolution: {integrity: sha512-lYayFWasDV78A+TjlEhr6ubb3odBV6OHjb+wdp8VQcyWWAEIjuwbCHaraEUS4m4yWoo0BvZo96It4VdzZRmRWw==}
@@ -9016,8 +9014,6 @@ snapshots:
     dependencies:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.5.5
-
-  '@repo/tsconfig@1.1.14': {}
 
   '@libsql/client@0.17.4':
     dependencies:
