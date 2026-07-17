@@ -117,7 +117,7 @@ export const HeaderNav = ({ className, searchEntries }: HeaderNavProps) => {
   return (
     <nav
       className={cn(
-        "flex h-16 w-full grid-cols-1 items-center gap-2 px-3 sm:grid sm:px-6",
+        "flex h-16 w-full grid-cols-3 items-center gap-2 px-3 sm:grid sm:px-6",
         className,
       )}
     >
