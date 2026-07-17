@@ -103,266 +103,240 @@ The remaining 13 scanner errors are triaged: 10 isolated content packages cannot
 - 063 · error · `require-reduced-motion` · `package.json:0` · **fixed** — unused motion dependency removed
 - 064 · warning · `rendering-conditional-render` · `preview.tsx:19` · **follow-up** — plausible defect; verify affected behavior before edit
 
-### @ui/card-stack
-
-- 065 · warning · `control-has-associated-label` · `card-stack.tsx:147` · **fixed** — control now has accessible name
-- 066 · error · `alt-text` · `card-stack.tsx:153` · **fixed** — verified in changed-scope scan
-- 067 · warning · `nextjs-no-img-element` · `card-stack.tsx:153` · **accepted** — portable content package; Next-only primitive would break copyability
-
 ### @ui/carousel-3d
 
-- 068 · warning · `no-giant-component` · `carousel-3d.tsx:83` · **deferred** — separate public-API or component-boundary refactor
-- 069 · warning · `exhaustive-deps` · `carousel-3d.tsx:201` · **follow-up** — inspect callback semantics; avoid mechanical dependency edits
-- 070 · warning · `no-nested-component-definition` · `carousel-3d.tsx:333` · **follow-up** — plausible defect; verify affected behavior before edit
-- 071 · warning · `no-unstable-nested-components` · `carousel-3d.tsx:333` · **deferred** — needs profiling or bundle evidence
-- 072 · warning · `no-array-index-as-key` · `carousel-3d.tsx:447` · **deferred** — mostly static decorative lists; change only with stable domain key
-- 073 · warning · `unused-dependency` · `package.json:0` · **fixed** — unused manifest entry and lock edge removed
+- 065 · warning · `no-giant-component` · `carousel-3d.tsx:83` · **deferred** — separate public-API or component-boundary refactor
+- 066 · warning · `exhaustive-deps` · `carousel-3d.tsx:201` · **follow-up** — inspect callback semantics; avoid mechanical dependency edits
+- 067 · warning · `no-nested-component-definition` · `carousel-3d.tsx:333` · **follow-up** — plausible defect; verify affected behavior before edit
+- 068 · warning · `no-unstable-nested-components` · `carousel-3d.tsx:333` · **deferred** — needs profiling or bundle evidence
+- 069 · warning · `no-array-index-as-key` · `carousel-3d.tsx:447` · **deferred** — mostly static decorative lists; change only with stable domain key
+- 070 · warning · `unused-dependency` · `package.json:0` · **fixed** — unused manifest entry and lock edge removed
 
 ### @ui/dynamic-ai-composer
 
-- 074 · warning · `use-lazy-motion` · `dynamic-ai-composer.tsx:5` · **deferred** — measure bundle/runtime impact before changing
-- 075 · warning · `no-array-index-as-key` · `dynamic-ai-composer.tsx:280` · **deferred** — mostly static decorative lists; change only with stable domain key
-- 076 · error · `require-reduced-motion` · `package.json:0` · **runtime fixed** — frame MotionProvider honors OS setting; isolated-package scan cannot see boundary
+- 071 · warning · `use-lazy-motion` · `dynamic-ai-composer.tsx:5` · **deferred** — measure bundle/runtime impact before changing
+- 072 · warning · `no-array-index-as-key` · `dynamic-ai-composer.tsx:280` · **deferred** — mostly static decorative lists; change only with stable domain key
+- 073 · error · `require-reduced-motion` · `package.json:0` · **runtime fixed** — frame MotionProvider honors OS setting; isolated-package scan cannot see boundary
 
 ### @ui/dynamic-island
 
-- 077 · warning · `use-lazy-motion` · `dynamic-island.tsx:4` · **deferred** — measure bundle/runtime impact before changing
-- 078 · warning · `use-lazy-motion` · `expanded-widgets.tsx:17` · **deferred** — measure bundle/runtime impact before changing
-- 079 · warning · `only-export-components` · `expanded-widgets.tsx:26` · **deferred** — separate public-API or component-boundary refactor
-- 080 · error · `require-reduced-motion` · `package.json:0` · **runtime fixed** — frame MotionProvider honors OS setting; isolated-package scan cannot see boundary
-- 081 · warning · `use-lazy-motion` · `ring.tsx:2` · **deferred** — measure bundle/runtime impact before changing
-- 082 · error · `no-layout-property-animation` · `ring.tsx:24` · **fixed** — verified in changed-scope scan
-- 083 · error · `no-layout-property-animation` · `ring.tsx:30` · **fixed** — verified in changed-scope scan
-- 084 · error · `no-layout-property-animation` · `ring.tsx:32` · **fixed** — verified in changed-scope scan
-- 085 · error · `no-layout-property-animation` · `ring.tsx:36` · **fixed** — verified in changed-scope scan
-- 086 · warning · `rendering-svg-precision` · `ring.tsx:59` · **deferred** — measure bundle/runtime impact before changing
-- 087 · error · `no-layout-property-animation` · `ring.tsx:66` · **fixed** — verified in changed-scope scan
-- 088 · warning · `use-lazy-motion` · `timer.tsx:1` · **deferred** — measure bundle/runtime impact before changing
-- 089 · warning · `rendering-svg-precision` · `timer.tsx:28` · **deferred** — measure bundle/runtime impact before changing
-- 090 · warning · `button-has-type` · `timer.tsx:47` · **fixed** — verified in changed-scope scan
+- 074 · warning · `use-lazy-motion` · `dynamic-island.tsx:4` · **deferred** — measure bundle/runtime impact before changing
+- 075 · warning · `use-lazy-motion` · `expanded-widgets.tsx:17` · **deferred** — measure bundle/runtime impact before changing
+- 076 · warning · `only-export-components` · `expanded-widgets.tsx:26` · **deferred** — separate public-API or component-boundary refactor
+- 077 · error · `require-reduced-motion` · `package.json:0` · **runtime fixed** — frame MotionProvider honors OS setting; isolated-package scan cannot see boundary
+- 078 · warning · `use-lazy-motion` · `ring.tsx:2` · **deferred** — measure bundle/runtime impact before changing
+- 079 · error · `no-layout-property-animation` · `ring.tsx:24` · **fixed** — verified in changed-scope scan
+- 080 · error · `no-layout-property-animation` · `ring.tsx:30` · **fixed** — verified in changed-scope scan
+- 081 · error · `no-layout-property-animation` · `ring.tsx:32` · **fixed** — verified in changed-scope scan
+- 082 · error · `no-layout-property-animation` · `ring.tsx:36` · **fixed** — verified in changed-scope scan
+- 083 · warning · `rendering-svg-precision` · `ring.tsx:59` · **deferred** — measure bundle/runtime impact before changing
+- 084 · error · `no-layout-property-animation` · `ring.tsx:66` · **fixed** — verified in changed-scope scan
+- 085 · warning · `use-lazy-motion` · `timer.tsx:1` · **deferred** — measure bundle/runtime impact before changing
+- 086 · warning · `rendering-svg-precision` · `timer.tsx:28` · **deferred** — measure bundle/runtime impact before changing
+- 087 · warning · `button-has-type` · `timer.tsx:47` · **fixed** — verified in changed-scope scan
 
 ### @ui/emerald-template
 
-- 091 · warning · `jsx-no-constructed-context-values` · `_components/chain-of-thought.tsx:53` · **deferred** — needs profiling or bundle evidence
-- 092 · warning · `prefer-module-scope-static-value` · `_components/chain-of-thought.tsx:102` · **deferred** — low-risk maintainability suggestion; separate cleanup
-- 093 · warning · `no-array-index-as-key` · `_components/features-section.tsx:93` · **deferred** — mostly static decorative lists; change only with stable domain key
-- 094 · warning · `nextjs-no-a-element` · `_components/footer.tsx:17` · **accepted** — portable content package; Next-only primitive would break copyability
-- 095 · warning · `nextjs-no-a-element` · `_components/footer.tsx:20` · **accepted** — portable content package; Next-only primitive would break copyability
-- 096 · warning · `nextjs-no-a-element` · `_components/footer.tsx:26` · **accepted** — portable content package; Next-only primitive would break copyability
-- 097 · warning · `nextjs-no-a-element` · `_components/footer.tsx:29` · **accepted** — portable content package; Next-only primitive would break copyability
-- 098 · warning · `nextjs-no-a-element` · `_components/footer.tsx:32` · **accepted** — portable content package; Next-only primitive would break copyability
-- 099 · warning · `nextjs-no-a-element` · `_components/footer.tsx:38` · **accepted** — portable content package; Next-only primitive would break copyability
-- 100 · warning · `nextjs-no-a-element` · `_components/footer.tsx:41` · **accepted** — portable content package; Next-only primitive would break copyability
-- 101 · warning · `unused-export` · `_components/footer.tsx:97` · **deferred** — separate public-API or component-boundary refactor
-- 102 · error · `effect-needs-cleanup` · `_components/header.tsx:17` · **accepted** — false positive; effect returns Motion unsubscribe
-- 103 · warning · `nextjs-no-a-element` · `_components/header.tsx:32` · **accepted** — portable content package; Next-only primitive would break copyability
-- 104 · warning · `nextjs-no-a-element` · `_components/header.tsx:39` · **accepted** — portable content package; Next-only primitive would break copyability
-- 105 · warning · `nextjs-no-a-element` · `_components/header.tsx:42` · **accepted** — portable content package; Next-only primitive would break copyability
-- 106 · warning · `nextjs-no-a-element` · `_components/header.tsx:47` · **accepted** — portable content package; Next-only primitive would break copyability
-- 107 · warning · `use-lazy-motion` · `_components/hero-example.tsx:16` · **deferred** — measure bundle/runtime impact before changing
-- 108 · warning · `unused-export` · `_components/hero-example.tsx:275` · **deferred** — separate public-API or component-boundary refactor
-- 109 · warning · `prefer-useReducer` · `_components/hero-example.tsx:275` · **deferred** — separate public-API or component-boundary refactor
-- 110 · warning · `rerender-state-only-in-handlers` · `_components/hero-example.tsx:285` · **deferred** — needs profiling or bundle evidence
-- 111 · warning · `async-await-in-loop` · `_components/hero-example.tsx:329` · **accepted** — intentional sequential demo animation
-- 112 · warning · `no-array-index-as-key` · `_components/hero-example.tsx:377` · **deferred** — mostly static decorative lists; change only with stable domain key
-- 113 · error · `effect-needs-cleanup` · `_components/hero-example.tsx:471` · **fixed** — timer cleanup added and route verified
-- 114 · warning · `dangerous-html-sink` · `_components/hero-example.tsx:480` · **fixed** — typewriter now writes textContent
-- 115 · warning · `dangerous-html-sink` · `_components/hero-example.tsx:495` · **fixed** — typewriter now writes textContent
-- 116 · warning · `prefer-use-effect-event` · `_components/hero-example.tsx:514` · **follow-up** — inspect callback semantics; avoid mechanical dependency edits
-- 117 · warning · `prefer-use-effect-event` · `_components/hero-example.tsx:514` · **follow-up** — inspect callback semantics; avoid mechanical dependency edits
-- 118 · warning · `anchor-is-valid` · `_components/hero-section.tsx:40` · **follow-up** — needs destination, keyboard model, or iframe trust contract
-- 119 · warning · `use-lazy-motion` · `_components/highlight-card.tsx:5` · **deferred** — measure bundle/runtime impact before changing
-- 120 · warning · `no-array-index-as-key` · `_components/integrations-section.tsx:54` · **deferred** — mostly static decorative lists; change only with stable domain key
-- 121 · warning · `rendering-svg-precision` · `_components/logo.tsx:14` · **deferred** — measure bundle/runtime impact before changing
-- 122 · warning · `use-lazy-motion` · `_components/workflow-section.tsx:13` · **deferred** — measure bundle/runtime impact before changing
-- 123 · warning · `unused-dependency` · `package.json:0` · **fixed** — unused manifest entry and lock edge removed
-- 124 · error · `require-reduced-motion` · `package.json:0` · **runtime fixed** — frame MotionProvider honors OS setting; isolated-package scan cannot see boundary
-- 125 · error · `low-supply-chain-score` · `package.json:13` · **accepted** — reviewed: no known vulnerability, install hooks, runtime deps, or unlocked artifact
-
-### @ui/expanding-header-menu
-
-- 126 · warning · `use-lazy-motion` · `expanding-header-menu.tsx:18` · **deferred** — measure bundle/runtime impact before changing
-- 127 · warning · `click-events-have-key-events` · `expanding-header-menu.tsx:30` · **fixed** — verified in changed-scope scan
-- 128 · warning · `nextjs-no-img-element` · `expanding-header-menu.tsx:54` · **accepted** — portable content package; Next-only primitive would break copyability
-- 129 · warning · `control-has-associated-label` · `expanding-header-menu.tsx:72` · **fixed** — control now has accessible name
-- 130 · warning · `button-has-type` · `expanding-header-menu.tsx:72` · **fixed** — verified in changed-scope scan
-- 131 · warning · `nextjs-no-img-element` · `expanding-header-menu.tsx:99` · **accepted** — portable content package; Next-only primitive would break copyability
-- 132 · warning · `control-has-associated-label` · `expanding-header-menu.tsx:123` · **fixed** — control now has accessible name
-- 133 · warning · `button-has-type` · `expanding-header-menu.tsx:123` · **fixed** — verified in changed-scope scan
-- 134 · warning · `button-has-type` · `expanding-header-menu.tsx:136` · **fixed** — verified in changed-scope scan
-- 135 · warning · `button-has-type` · `expanding-header-menu.tsx:140` · **fixed** — verified in changed-scope scan
-- 136 · warning · `button-has-type` · `expanding-header-menu.tsx:144` · **fixed** — verified in changed-scope scan
-- 137 · warning · `button-has-type` · `expanding-header-menu.tsx:150` · **fixed** — verified in changed-scope scan
-- 138 · warning · `button-has-type` · `expanding-header-menu.tsx:156` · **fixed** — verified in changed-scope scan
-- 139 · warning · `button-has-type` · `expanding-header-menu.tsx:162` · **fixed** — verified in changed-scope scan
-- 140 · warning · `button-has-type` · `expanding-header-menu.tsx:173` · **fixed** — verified in changed-scope scan
-- 141 · warning · `button-has-type` · `expanding-header-menu.tsx:180` · **fixed** — verified in changed-scope scan
-- 142 · warning · `nextjs-no-img-element` · `preview.tsx:17` · **accepted** — portable content package; Next-only primitive would break copyability
+- 088 · warning · `jsx-no-constructed-context-values` · `_components/chain-of-thought.tsx:53` · **deferred** — needs profiling or bundle evidence
+- 089 · warning · `prefer-module-scope-static-value` · `_components/chain-of-thought.tsx:102` · **deferred** — low-risk maintainability suggestion; separate cleanup
+- 090 · warning · `no-array-index-as-key` · `_components/features-section.tsx:93` · **deferred** — mostly static decorative lists; change only with stable domain key
+- 091 · warning · `nextjs-no-a-element` · `_components/footer.tsx:17` · **accepted** — portable content package; Next-only primitive would break copyability
+- 092 · warning · `nextjs-no-a-element` · `_components/footer.tsx:20` · **accepted** — portable content package; Next-only primitive would break copyability
+- 093 · warning · `nextjs-no-a-element` · `_components/footer.tsx:26` · **accepted** — portable content package; Next-only primitive would break copyability
+- 094 · warning · `nextjs-no-a-element` · `_components/footer.tsx:29` · **accepted** — portable content package; Next-only primitive would break copyability
+- 095 · warning · `nextjs-no-a-element` · `_components/footer.tsx:32` · **accepted** — portable content package; Next-only primitive would break copyability
+- 096 · warning · `nextjs-no-a-element` · `_components/footer.tsx:38` · **accepted** — portable content package; Next-only primitive would break copyability
+- 097 · warning · `nextjs-no-a-element` · `_components/footer.tsx:41` · **accepted** — portable content package; Next-only primitive would break copyability
+- 098 · warning · `unused-export` · `_components/footer.tsx:97` · **deferred** — separate public-API or component-boundary refactor
+- 099 · error · `effect-needs-cleanup` · `_components/header.tsx:17` · **accepted** — false positive; effect returns Motion unsubscribe
+- 100 · warning · `nextjs-no-a-element` · `_components/header.tsx:32` · **accepted** — portable content package; Next-only primitive would break copyability
+- 101 · warning · `nextjs-no-a-element` · `_components/header.tsx:39` · **accepted** — portable content package; Next-only primitive would break copyability
+- 102 · warning · `nextjs-no-a-element` · `_components/header.tsx:42` · **accepted** — portable content package; Next-only primitive would break copyability
+- 103 · warning · `nextjs-no-a-element` · `_components/header.tsx:47` · **accepted** — portable content package; Next-only primitive would break copyability
+- 104 · warning · `use-lazy-motion` · `_components/hero-example.tsx:16` · **deferred** — measure bundle/runtime impact before changing
+- 105 · warning · `unused-export` · `_components/hero-example.tsx:275` · **deferred** — separate public-API or component-boundary refactor
+- 106 · warning · `prefer-useReducer` · `_components/hero-example.tsx:275` · **deferred** — separate public-API or component-boundary refactor
+- 107 · warning · `rerender-state-only-in-handlers` · `_components/hero-example.tsx:285` · **deferred** — needs profiling or bundle evidence
+- 108 · warning · `async-await-in-loop` · `_components/hero-example.tsx:329` · **accepted** — intentional sequential demo animation
+- 109 · warning · `no-array-index-as-key` · `_components/hero-example.tsx:377` · **deferred** — mostly static decorative lists; change only with stable domain key
+- 110 · error · `effect-needs-cleanup` · `_components/hero-example.tsx:471` · **fixed** — timer cleanup added and route verified
+- 111 · warning · `dangerous-html-sink` · `_components/hero-example.tsx:480` · **fixed** — typewriter now writes textContent
+- 112 · warning · `dangerous-html-sink` · `_components/hero-example.tsx:495` · **fixed** — typewriter now writes textContent
+- 113 · warning · `prefer-use-effect-event` · `_components/hero-example.tsx:514` · **follow-up** — inspect callback semantics; avoid mechanical dependency edits
+- 114 · warning · `prefer-use-effect-event` · `_components/hero-example.tsx:514` · **follow-up** — inspect callback semantics; avoid mechanical dependency edits
+- 115 · warning · `anchor-is-valid` · `_components/hero-section.tsx:40` · **follow-up** — needs destination, keyboard model, or iframe trust contract
+- 116 · warning · `use-lazy-motion` · `_components/highlight-card.tsx:5` · **deferred** — measure bundle/runtime impact before changing
+- 117 · warning · `no-array-index-as-key` · `_components/integrations-section.tsx:54` · **deferred** — mostly static decorative lists; change only with stable domain key
+- 118 · warning · `rendering-svg-precision` · `_components/logo.tsx:14` · **deferred** — measure bundle/runtime impact before changing
+- 119 · warning · `use-lazy-motion` · `_components/workflow-section.tsx:13` · **deferred** — measure bundle/runtime impact before changing
+- 120 · warning · `unused-dependency` · `package.json:0` · **fixed** — unused manifest entry and lock edge removed
+- 121 · error · `require-reduced-motion` · `package.json:0` · **runtime fixed** — frame MotionProvider honors OS setting; isolated-package scan cannot see boundary
+- 122 · error · `low-supply-chain-score` · `package.json:13` · **accepted** — reviewed: no known vulnerability, install hooks, runtime deps, or unlocked artifact
 
 ### @ui/feed
 
-- 143 · warning · `nextjs-no-img-element` · `preview.tsx:80` · **accepted** — portable content package; Next-only primitive would break copyability
-- 144 · warning · `img-redundant-alt` · `preview.tsx:83` · **fixed** — verified in changed-scope scan
+- 123 · warning · `nextjs-no-img-element` · `preview.tsx:80` · **accepted** — portable content package; Next-only primitive would break copyability
+- 124 · warning · `img-redundant-alt` · `preview.tsx:83` · **fixed** — verified in changed-scope scan
 
 ### @ui/filter-bar
 
-- 145 · warning · `no-barrel-import` · `_components/active-filters.tsx:14` · **deferred** — measure bundle/runtime impact before changing
-- 146 · warning · `unused-export` · `_components/active-filters.tsx:82` · **deferred** — separate public-API or component-boundary refactor
-- 147 · warning · `no-barrel-import` · `_components/filter-operator.tsx:20` · **deferred** — measure bundle/runtime impact before changing
-- 148 · warning · `unused-export` · `_components/filter-operator.tsx:99` · **deferred** — separate public-API or component-boundary refactor
-- 149 · warning · `unused-export` · `_components/filter-operator.tsx:121` · **deferred** — separate public-API or component-boundary refactor
-- 150 · warning · `unused-export` · `_components/filter-operator.tsx:277` · **deferred** — separate public-API or component-boundary refactor
-- 151 · warning · `no-barrel-import` · `_components/filter-selector.tsx:37` · **deferred** — measure bundle/runtime impact before changing
-- 152 · warning · `no-chain-state-updates` · `_components/filter-selector.tsx:77` · **accepted** — React 19 batches these state updates; no measured extra render
-- 153 · error · `effect-needs-cleanup` · `_components/filter-selector.tsx:81` · **fixed** — timer cleanup added and route verified
-- 154 · warning · `no-event-handler` · `_components/filter-selector.tsx:81` · **fixed** — verified in changed-scope scan
-- 155 · warning · `unused-export` · `_components/filter-selector.tsx:212` · **deferred** — separate public-API or component-boundary refactor
-- 156 · warning · `unused-export` · `_components/filter-selector.tsx:325` · **deferred** — separate public-API or component-boundary refactor
-- 157 · error · `rules-of-hooks` · `_components/filter-selector.tsx:337` · **fixed** — verified in changed-scope scan
-- 158 · warning · `js-set-map-lookups` · `_components/filter-selector.tsx:356` · **deferred** — measure bundle/runtime impact before changing
-- 159 · warning · `no-barrel-import` · `_components/filter-value.tsx:49` · **deferred** — measure bundle/runtime impact before changing
-- 160 · error · `no-ref-current-in-render` · `_components/filter-value.tsx:115` · **fixed** — verified in changed-scope scan
-- 161 · warning · `unused-export` · `_components/filter-value.tsx:252` · **deferred** — separate public-API or component-boundary refactor
-- 162 · warning · `exhaustive-deps` · `_components/filter-value.tsx:271` · **follow-up** — inspect callback semantics; avoid mechanical dependency edits
-- 163 · warning · `unused-export` · `_components/filter-value.tsx:350` · **deferred** — separate public-API or component-boundary refactor
-- 164 · warning · `unused-export` · `_components/filter-value.tsx:411` · **deferred** — separate public-API or component-boundary refactor
-- 165 · warning · `js-set-map-lookups` · `_components/filter-value.tsx:417` · **deferred** — measure bundle/runtime impact before changing
-- 166 · warning · `unused-export` · `_components/filter-value.tsx:456` · **deferred** — separate public-API or component-boundary refactor
-- 167 · warning · `js-set-map-lookups` · `_components/filter-value.tsx:462` · **deferred** — measure bundle/runtime impact before changing
-- 168 · warning · `unused-export` · `_components/filter-value.tsx:514` · **deferred** — separate public-API or component-boundary refactor
-- 169 · warning · `unused-export` · `_components/filter-value.tsx:537` · **deferred** — separate public-API or component-boundary refactor
-- 170 · warning · `unused-export` · `_components/filter-value.tsx:551` · **deferred** — separate public-API or component-boundary refactor
-- 171 · warning · `unused-export` · `_components/filter-value.tsx:573` · **deferred** — separate public-API or component-boundary refactor
-- 172 · warning · `unused-export` · `_components/filter-value.tsx:683` · **deferred** — separate public-API or component-boundary refactor
-- 173 · warning · `exhaustive-deps` · `_components/filter-value.tsx:689` · **follow-up** — inspect callback semantics; avoid mechanical dependency edits
-- 174 · warning · `js-set-map-lookups` · `_components/filter-value.tsx:695` · **deferred** — measure bundle/runtime impact before changing
-- 175 · warning · `unused-export` · `_components/filter-value.tsx:742` · **deferred** — separate public-API or component-boundary refactor
-- 176 · warning · `exhaustive-deps` · `_components/filter-value.tsx:748` · **follow-up** — inspect callback semantics; avoid mechanical dependency edits
-- 177 · warning · `js-set-map-lookups` · `_components/filter-value.tsx:754` · **deferred** — measure bundle/runtime impact before changing
-- 178 · warning · `unused-export` · `_components/filter-value.tsx:801` · **deferred** — separate public-API or component-boundary refactor
-- 179 · warning · `unused-export` · `_components/filter-value.tsx:843` · **deferred** — separate public-API or component-boundary refactor
-- 180 · warning · `unused-export` · `_components/filter-value.tsx:870` · **deferred** — separate public-API or component-boundary refactor
-- 181 · warning · `exhaustive-deps` · `_components/filter-value.tsx:943` · **follow-up** — inspect callback semantics; avoid mechanical dependency edits
-- 182 · warning · `unused-export` · `_components/filter-value.tsx:1022` · **deferred** — separate public-API or component-boundary refactor
-- 183 · warning · `js-combine-iterations` · `filter-package/core/columns/column-data-service.ts:51` · **deferred** — measure bundle/runtime impact before changing
-- 184 · warning · `js-combine-iterations` · `filter-package/core/columns/column-data-service.ts:120` · **deferred** — measure bundle/runtime impact before changing
-- 185 · warning · `js-combine-iterations` · `filter-package/core/columns/column-data-service.ts:216` · **deferred** — measure bundle/runtime impact before changing
-- 186 · warning · `no-barrel-import` · `filter-package/hooks/use-data-table-filters.ts:22` · **deferred** — measure bundle/runtime impact before changing
-- 187 · warning · `exhaustive-deps` · `filter-package/hooks/use-data-table-filters.ts:89` · **follow-up** — inspect callback semantics; avoid mechanical dependency edits
-- 188 · warning · `unused-file` · `filter-package/integrations/tanstack-table/filter-fns.ts:0` · **deferred** — separate public-API or component-boundary refactor
-- 189 · warning · `unused-file` · `filter-package/integrations/tanstack-table/index.ts:0` · **deferred** — separate public-API or component-boundary refactor
-- 190 · warning · `js-index-maps` · `filter-package/integrations/tanstack-table/index.ts:17` · **deferred** — measure bundle/runtime impact before changing
-- 191 · warning · `js-set-map-lookups` · `filter-package/lib/array.ts:4` · **deferred** — measure bundle/runtime impact before changing
-- 192 · warning · `unused-export` · `filter-package/lib/array.ts:129` · **deferred** — separate public-API or component-boundary refactor
-- 193 · warning · `js-set-map-lookups` · `filter-package/lib/array.ts:138` · **deferred** — measure bundle/runtime impact before changing
-- 194 · warning · `unused-export` · `filter-package/lib/array.ts:175` · **deferred** — separate public-API or component-boundary refactor
-- 195 · warning · `unused-export` · `filter-package/lib/array.ts:246` · **deferred** — separate public-API or component-boundary refactor
-- 196 · warning · `unused-export` · `filter-package/lib/filter-fns.ts:217` · **deferred** — separate public-API or component-boundary refactor
-- 197 · warning · `unused-export` · `filter-package/lib/helpers.ts:183` · **deferred** — separate public-API or component-boundary refactor
-- 198 · warning · `unused-export` · `filter-package/lib/order-fns.ts:206` · **deferred** — separate public-API or component-boundary refactor
-- 199 · warning · `no-barrel-import` · `filters.tsx:12` · **deferred** — measure bundle/runtime impact before changing
-- 200 · warning · `no-barrel-import` · `preview.tsx:7` · **deferred** — measure bundle/runtime impact before changing
+- 125 · warning · `no-barrel-import` · `_components/active-filters.tsx:14` · **deferred** — measure bundle/runtime impact before changing
+- 126 · warning · `unused-export` · `_components/active-filters.tsx:82` · **deferred** — separate public-API or component-boundary refactor
+- 127 · warning · `no-barrel-import` · `_components/filter-operator.tsx:20` · **deferred** — measure bundle/runtime impact before changing
+- 128 · warning · `unused-export` · `_components/filter-operator.tsx:99` · **deferred** — separate public-API or component-boundary refactor
+- 129 · warning · `unused-export` · `_components/filter-operator.tsx:121` · **deferred** — separate public-API or component-boundary refactor
+- 130 · warning · `unused-export` · `_components/filter-operator.tsx:277` · **deferred** — separate public-API or component-boundary refactor
+- 131 · warning · `no-barrel-import` · `_components/filter-selector.tsx:37` · **deferred** — measure bundle/runtime impact before changing
+- 132 · warning · `no-chain-state-updates` · `_components/filter-selector.tsx:77` · **accepted** — React 19 batches these state updates; no measured extra render
+- 133 · error · `effect-needs-cleanup` · `_components/filter-selector.tsx:81` · **fixed** — timer cleanup added and route verified
+- 134 · warning · `no-event-handler` · `_components/filter-selector.tsx:81` · **fixed** — verified in changed-scope scan
+- 135 · warning · `unused-export` · `_components/filter-selector.tsx:212` · **deferred** — separate public-API or component-boundary refactor
+- 136 · warning · `unused-export` · `_components/filter-selector.tsx:325` · **deferred** — separate public-API or component-boundary refactor
+- 137 · error · `rules-of-hooks` · `_components/filter-selector.tsx:337` · **fixed** — verified in changed-scope scan
+- 138 · warning · `js-set-map-lookups` · `_components/filter-selector.tsx:356` · **deferred** — measure bundle/runtime impact before changing
+- 139 · warning · `no-barrel-import` · `_components/filter-value.tsx:49` · **deferred** — measure bundle/runtime impact before changing
+- 140 · error · `no-ref-current-in-render` · `_components/filter-value.tsx:115` · **fixed** — verified in changed-scope scan
+- 141 · warning · `unused-export` · `_components/filter-value.tsx:252` · **deferred** — separate public-API or component-boundary refactor
+- 142 · warning · `exhaustive-deps` · `_components/filter-value.tsx:271` · **follow-up** — inspect callback semantics; avoid mechanical dependency edits
+- 143 · warning · `unused-export` · `_components/filter-value.tsx:350` · **deferred** — separate public-API or component-boundary refactor
+- 144 · warning · `unused-export` · `_components/filter-value.tsx:411` · **deferred** — separate public-API or component-boundary refactor
+- 145 · warning · `js-set-map-lookups` · `_components/filter-value.tsx:417` · **deferred** — measure bundle/runtime impact before changing
+- 146 · warning · `unused-export` · `_components/filter-value.tsx:456` · **deferred** — separate public-API or component-boundary refactor
+- 147 · warning · `js-set-map-lookups` · `_components/filter-value.tsx:462` · **deferred** — measure bundle/runtime impact before changing
+- 148 · warning · `unused-export` · `_components/filter-value.tsx:514` · **deferred** — separate public-API or component-boundary refactor
+- 149 · warning · `unused-export` · `_components/filter-value.tsx:537` · **deferred** — separate public-API or component-boundary refactor
+- 150 · warning · `unused-export` · `_components/filter-value.tsx:551` · **deferred** — separate public-API or component-boundary refactor
+- 151 · warning · `unused-export` · `_components/filter-value.tsx:573` · **deferred** — separate public-API or component-boundary refactor
+- 152 · warning · `unused-export` · `_components/filter-value.tsx:683` · **deferred** — separate public-API or component-boundary refactor
+- 153 · warning · `exhaustive-deps` · `_components/filter-value.tsx:689` · **follow-up** — inspect callback semantics; avoid mechanical dependency edits
+- 154 · warning · `js-set-map-lookups` · `_components/filter-value.tsx:695` · **deferred** — measure bundle/runtime impact before changing
+- 155 · warning · `unused-export` · `_components/filter-value.tsx:742` · **deferred** — separate public-API or component-boundary refactor
+- 156 · warning · `exhaustive-deps` · `_components/filter-value.tsx:748` · **follow-up** — inspect callback semantics; avoid mechanical dependency edits
+- 157 · warning · `js-set-map-lookups` · `_components/filter-value.tsx:754` · **deferred** — measure bundle/runtime impact before changing
+- 158 · warning · `unused-export` · `_components/filter-value.tsx:801` · **deferred** — separate public-API or component-boundary refactor
+- 159 · warning · `unused-export` · `_components/filter-value.tsx:843` · **deferred** — separate public-API or component-boundary refactor
+- 160 · warning · `unused-export` · `_components/filter-value.tsx:870` · **deferred** — separate public-API or component-boundary refactor
+- 161 · warning · `exhaustive-deps` · `_components/filter-value.tsx:943` · **follow-up** — inspect callback semantics; avoid mechanical dependency edits
+- 162 · warning · `unused-export` · `_components/filter-value.tsx:1022` · **deferred** — separate public-API or component-boundary refactor
+- 163 · warning · `js-combine-iterations` · `filter-package/core/columns/column-data-service.ts:51` · **deferred** — measure bundle/runtime impact before changing
+- 164 · warning · `js-combine-iterations` · `filter-package/core/columns/column-data-service.ts:120` · **deferred** — measure bundle/runtime impact before changing
+- 165 · warning · `js-combine-iterations` · `filter-package/core/columns/column-data-service.ts:216` · **deferred** — measure bundle/runtime impact before changing
+- 166 · warning · `no-barrel-import` · `filter-package/hooks/use-data-table-filters.ts:22` · **deferred** — measure bundle/runtime impact before changing
+- 167 · warning · `exhaustive-deps` · `filter-package/hooks/use-data-table-filters.ts:89` · **follow-up** — inspect callback semantics; avoid mechanical dependency edits
+- 168 · warning · `unused-file` · `filter-package/integrations/tanstack-table/filter-fns.ts:0` · **deferred** — separate public-API or component-boundary refactor
+- 169 · warning · `unused-file` · `filter-package/integrations/tanstack-table/index.ts:0` · **deferred** — separate public-API or component-boundary refactor
+- 170 · warning · `js-index-maps` · `filter-package/integrations/tanstack-table/index.ts:17` · **deferred** — measure bundle/runtime impact before changing
+- 171 · warning · `js-set-map-lookups` · `filter-package/lib/array.ts:4` · **deferred** — measure bundle/runtime impact before changing
+- 172 · warning · `unused-export` · `filter-package/lib/array.ts:129` · **deferred** — separate public-API or component-boundary refactor
+- 173 · warning · `js-set-map-lookups` · `filter-package/lib/array.ts:138` · **deferred** — measure bundle/runtime impact before changing
+- 174 · warning · `unused-export` · `filter-package/lib/array.ts:175` · **deferred** — separate public-API or component-boundary refactor
+- 175 · warning · `unused-export` · `filter-package/lib/array.ts:246` · **deferred** — separate public-API or component-boundary refactor
+- 176 · warning · `unused-export` · `filter-package/lib/filter-fns.ts:217` · **deferred** — separate public-API or component-boundary refactor
+- 177 · warning · `unused-export` · `filter-package/lib/helpers.ts:183` · **deferred** — separate public-API or component-boundary refactor
+- 178 · warning · `unused-export` · `filter-package/lib/order-fns.ts:206` · **deferred** — separate public-API or component-boundary refactor
+- 179 · warning · `no-barrel-import` · `filters.tsx:12` · **deferred** — measure bundle/runtime impact before changing
+- 180 · warning · `no-barrel-import` · `preview.tsx:7` · **deferred** — measure bundle/runtime impact before changing
 
 ### @ui/geometric-orb
 
-- 201 · warning · `rerender-lazy-ref-init` · `geometric-orb.tsx:72` · **deferred** — needs profiling or bundle evidence
+- 181 · warning · `rerender-lazy-ref-init` · `geometric-orb.tsx:72` · **deferred** — needs profiling or bundle evidence
 
 ### @ui/gradient-orb
 
-- 202 · warning · `unused-dependency` · `package.json:0` · **fixed** — unused manifest entry and lock edge removed
+- 182 · warning · `unused-dependency` · `package.json:0` · **fixed** — unused manifest entry and lock edge removed
 
 ### @ui/infinite-grid
 
-- 203 · warning · `no-static-element-interactions` · `infinite-grid.tsx:456` · **follow-up** — needs destination, keyboard model, or iframe trust contract
-- 204 · warning · `no-permanent-will-change` · `infinite-grid.tsx:479` · **deferred** — measure bundle/runtime impact before changing
-- 205 · warning · `no-permanent-will-change` · `infinite-grid.tsx:500` · **deferred** — measure bundle/runtime impact before changing
-- 206 · error · `require-reduced-motion` · `package.json:0` · **runtime fixed** — frame MotionProvider honors OS setting; isolated-package scan cannot see boundary
-- 207 · warning · `use-lazy-motion` · `preview.tsx:3` · **deferred** — measure bundle/runtime impact before changing
-- 208 · warning · `no-scale-from-zero` · `preview.tsx:10` · **deferred** — visual style choice; needs product-motion review
-- 209 · error · `alt-text` · `preview.tsx:17` · **fixed** — verified in changed-scope scan
+- 183 · warning · `no-static-element-interactions` · `infinite-grid.tsx:456` · **follow-up** — needs destination, keyboard model, or iframe trust contract
+- 184 · warning · `no-permanent-will-change` · `infinite-grid.tsx:479` · **deferred** — measure bundle/runtime impact before changing
+- 185 · warning · `no-permanent-will-change` · `infinite-grid.tsx:500` · **deferred** — measure bundle/runtime impact before changing
+- 186 · error · `require-reduced-motion` · `package.json:0` · **runtime fixed** — frame MotionProvider honors OS setting; isolated-package scan cannot see boundary
+- 187 · warning · `use-lazy-motion` · `preview.tsx:3` · **deferred** — measure bundle/runtime impact before changing
+- 188 · warning · `no-scale-from-zero` · `preview.tsx:10` · **deferred** — visual style choice; needs product-motion review
+- 189 · error · `alt-text` · `preview.tsx:17` · **fixed** — verified in changed-scope scan
 
 ### @ui/ios-volume-slider
 
-- 210 · warning · `use-lazy-motion` · `ios-volume-slider.tsx:3` · **deferred** — measure bundle/runtime impact before changing
-- 211 · error · `require-reduced-motion` · `package.json:0` · **runtime fixed** — frame MotionProvider honors OS setting; isolated-package scan cannot see boundary
+- 190 · warning · `use-lazy-motion` · `ios-volume-slider.tsx:3` · **deferred** — measure bundle/runtime impact before changing
+- 191 · error · `require-reduced-motion` · `package.json:0` · **runtime fixed** — frame MotionProvider honors OS setting; isolated-package scan cannot see boundary
 
 ### @ui/light-dark-toggle
 
-- 212 · warning · `use-lazy-motion` · `light-dark-toggle.tsx:1` · **deferred** — measure bundle/runtime impact before changing
-- 213 · error · `require-reduced-motion` · `package.json:0` · **runtime fixed** — frame MotionProvider honors OS setting; isolated-package scan cannot see boundary
-- 214 · warning · `button-has-type` · `preview.tsx:14` · **fixed** — verified in changed-scope scan
+- 192 · warning · `use-lazy-motion` · `light-dark-toggle.tsx:1` · **deferred** — measure bundle/runtime impact before changing
+- 193 · error · `require-reduced-motion` · `package.json:0` · **runtime fixed** — frame MotionProvider honors OS setting; isolated-package scan cannot see boundary
+- 194 · warning · `button-has-type` · `preview.tsx:14` · **fixed** — verified in changed-scope scan
 
 ### @ui/like-button
 
-- 215 · warning · `use-lazy-motion` · `like-button.tsx:5` · **deferred** — measure bundle/runtime impact before changing
-- 216 · warning · `no-scale-from-zero` · `like-button.tsx:24` · **deferred** — visual style choice; needs product-motion review
-- 217 · warning · `prefer-module-scope-static-value` · `like-button.tsx:45` · **deferred** — low-risk maintainability suggestion; separate cleanup
-- 218 · warning · `no-array-index-as-key` · `like-button.tsx:66` · **deferred** — mostly static decorative lists; change only with stable domain key
-- 219 · warning · `rerender-functional-setstate` · `like-button.tsx:163` · **deferred** — needs profiling or bundle evidence
-- 220 · warning · `rerender-functional-setstate` · `like-button.tsx:166` · **deferred** — needs profiling or bundle evidence
-- 221 · warning · `no-scale-from-zero` · `like-button.tsx:185` · **deferred** — visual style choice; needs product-motion review
-- 222 · error · `require-reduced-motion` · `package.json:0` · **runtime fixed** — frame MotionProvider honors OS setting; isolated-package scan cannot see boundary
+- 195 · warning · `use-lazy-motion` · `like-button.tsx:5` · **deferred** — measure bundle/runtime impact before changing
+- 196 · warning · `no-scale-from-zero` · `like-button.tsx:24` · **deferred** — visual style choice; needs product-motion review
+- 197 · warning · `prefer-module-scope-static-value` · `like-button.tsx:45` · **deferred** — low-risk maintainability suggestion; separate cleanup
+- 198 · warning · `no-array-index-as-key` · `like-button.tsx:66` · **deferred** — mostly static decorative lists; change only with stable domain key
+- 199 · warning · `rerender-functional-setstate` · `like-button.tsx:163` · **deferred** — needs profiling or bundle evidence
+- 200 · warning · `rerender-functional-setstate` · `like-button.tsx:166` · **deferred** — needs profiling or bundle evidence
+- 201 · warning · `no-scale-from-zero` · `like-button.tsx:185` · **deferred** — visual style choice; needs product-motion review
+- 202 · error · `require-reduced-motion` · `package.json:0` · **runtime fixed** — frame MotionProvider honors OS setting; isolated-package scan cannot see boundary
 
 ### @ui/radial-slider
 
-- 223 · error · `require-reduced-motion` · `package.json:0` · **runtime fixed** — frame MotionProvider honors OS setting; isolated-package scan cannot see boundary
-- 224 · warning · `use-lazy-motion` · `radial-slider.tsx:3` · **deferred** — measure bundle/runtime impact before changing
+- 203 · error · `require-reduced-motion` · `package.json:0` · **runtime fixed** — frame MotionProvider honors OS setting; isolated-package scan cannot see boundary
+- 204 · warning · `use-lazy-motion` · `radial-slider.tsx:3` · **deferred** — measure bundle/runtime impact before changing
 
 ### @ui/sidebar
 
-- 225 · warning · `unused-file` · `resizable-demo.tsx:0` · **deferred** — separate public-API or component-boundary refactor
-- 226 · warning · `nextjs-no-img-element` · `sidebar.tsx:138` · **accepted** — portable content package; Next-only primitive would break copyability
-- 227 · warning · `no-static-element-interactions` · `sidebar.tsx:239` · **follow-up** — needs destination, keyboard model, or iframe trust contract
+- 205 · warning · `unused-file` · `resizable-demo.tsx:0` · **deferred** — separate public-API or component-boundary refactor
+- 206 · warning · `nextjs-no-img-element` · `sidebar.tsx:138` · **accepted** — portable content package; Next-only primitive would break copyability
+- 207 · warning · `no-static-element-interactions` · `sidebar.tsx:239` · **follow-up** — needs destination, keyboard model, or iframe trust contract
 
 ### @ui/snail-timer
 
-- 228 · warning · `button-has-type` · `preview.tsx:15` · **fixed** — verified in changed-scope scan
-- 229 · warning · `rendering-svg-precision` · `snail-timer.tsx:65` · **deferred** — measure bundle/runtime impact before changing
+- 208 · warning · `button-has-type` · `preview.tsx:15` · **fixed** — verified in changed-scope scan
+- 209 · warning · `rendering-svg-precision` · `snail-timer.tsx:65` · **deferred** — measure bundle/runtime impact before changing
 
 ### @ui/spinner-pixel-grid
 
-- 230 · warning · `no-match-media-in-state-initializer` · `spinner-pixel-grid.tsx:222` · **follow-up** — plausible defect; verify affected behavior before edit
-- 231 · warning · `only-export-components` · `spinner-pixel-grid.tsx:305` · **deferred** — separate public-API or component-boundary refactor
-- 232 · warning · `only-export-components` · `spinner-pixel-grid.tsx:305` · **deferred** — separate public-API or component-boundary refactor
+- 210 · warning · `no-match-media-in-state-initializer` · `spinner-pixel-grid.tsx:222` · **follow-up** — plausible defect; verify affected behavior before edit
+- 211 · warning · `only-export-components` · `spinner-pixel-grid.tsx:305` · **deferred** — separate public-API or component-boundary refactor
+- 212 · warning · `only-export-components` · `spinner-pixel-grid.tsx:305` · **deferred** — separate public-API or component-boundary refactor
 
 ### @ui/spreadsheet
 
-- 233 · warning · `no-static-element-interactions` · `components/memoized-table-body.tsx:60` · **follow-up** — needs destination, keyboard model, or iframe trust contract
-- 234 · warning · `no-static-element-interactions` · `components/memoized-table-body.tsx:77` · **follow-up** — needs destination, keyboard model, or iframe trust contract
-- 235 · warning · `no-static-element-interactions` · `components/resize-handle.tsx:88` · **follow-up** — needs destination, keyboard model, or iframe trust contract
-- 236 · warning · `no-static-element-interactions` · `components/spreadsheet.tsx:132` · **follow-up** — needs destination, keyboard model, or iframe trust contract
-- 237 · warning · `no-static-element-interactions` · `components/spreadsheet.tsx:155` · **follow-up** — needs destination, keyboard model, or iframe trust contract
-- 238 · warning · `exhaustive-deps` · `lib/use-spreadsheet-handlers.ts:280` · **follow-up** — inspect callback semantics; avoid mechanical dependency edits
+- 213 · warning · `no-static-element-interactions` · `components/memoized-table-body.tsx:60` · **follow-up** — needs destination, keyboard model, or iframe trust contract
+- 214 · warning · `no-static-element-interactions` · `components/memoized-table-body.tsx:77` · **follow-up** — needs destination, keyboard model, or iframe trust contract
+- 215 · warning · `no-static-element-interactions` · `components/resize-handle.tsx:88` · **follow-up** — needs destination, keyboard model, or iframe trust contract
+- 216 · warning · `no-static-element-interactions` · `components/spreadsheet.tsx:132` · **follow-up** — needs destination, keyboard model, or iframe trust contract
+- 217 · warning · `no-static-element-interactions` · `components/spreadsheet.tsx:155` · **follow-up** — needs destination, keyboard model, or iframe trust contract
+- 218 · warning · `exhaustive-deps` · `lib/use-spreadsheet-handlers.ts:280` · **follow-up** — inspect callback semantics; avoid mechanical dependency edits
 
 ### @ui/tooltip-grid
 
-- 239 · error · `require-reduced-motion` · `package.json:0` · **runtime fixed** — frame MotionProvider honors OS setting; isolated-package scan cannot see boundary
-- 240 · warning · `use-lazy-motion` · `tooltip.tsx:35` · **deferred** — measure bundle/runtime impact before changing
-- 241 · warning · `no-chain-state-updates` · `tooltip.tsx:172` · **accepted** — React 19 batches these state updates; no measured extra render
-- 242 · warning · `exhaustive-deps` · `tooltip.tsx:174` · **follow-up** — inspect callback semantics; avoid mechanical dependency edits
-- 243 · warning · `exhaustive-deps` · `tooltip.tsx:184` · **follow-up** — inspect callback semantics; avoid mechanical dependency edits
-- 244 · error · `no-layout-property-animation` · `tooltip.tsx:320` · **fixed** — verified in changed-scope scan
-- 245 · error · `no-layout-property-animation` · `tooltip.tsx:321` · **fixed** — verified in changed-scope scan
-- 246 · error · `no-layout-property-animation` · `tooltip.tsx:322` · **fixed** — verified in changed-scope scan
-- 247 · error · `no-layout-property-animation` · `tooltip.tsx:330` · **fixed** — verified in changed-scope scan
-- 248 · error · `no-layout-property-animation` · `tooltip.tsx:331` · **fixed** — verified in changed-scope scan
-- 249 · error · `no-layout-property-animation` · `tooltip.tsx:332` · **fixed** — verified in changed-scope scan
-- 250 · error · `no-unguarded-browser-global-in-render-or-hook-init` · `tooltip.tsx:340` · **fixed** — verified in changed-scope scan
-- 251 · error · `no-layout-property-animation` · `tooltip.tsx:341` · **fixed** — verified in changed-scope scan
-- 252 · error · `no-layout-property-animation` · `tooltip.tsx:342` · **fixed** — verified in changed-scope scan
-- 253 · error · `no-layout-property-animation` · `tooltip.tsx:343` · **fixed** — verified in changed-scope scan
-- 254 · error · `no-unguarded-browser-global-in-render-or-hook-init` · `tooltip.tsx:351` · **fixed** — verified in changed-scope scan
-- 255 · error · `no-layout-property-animation` · `tooltip.tsx:352` · **fixed** — verified in changed-scope scan
-- 256 · error · `no-layout-property-animation` · `tooltip.tsx:353` · **fixed** — verified in changed-scope scan
-- 257 · error · `no-layout-property-animation` · `tooltip.tsx:354` · **fixed** — verified in changed-scope scan
+- 219 · error · `require-reduced-motion` · `package.json:0` · **runtime fixed** — frame MotionProvider honors OS setting; isolated-package scan cannot see boundary
+- 220 · warning · `use-lazy-motion` · `tooltip.tsx:35` · **deferred** — measure bundle/runtime impact before changing
+- 221 · warning · `no-chain-state-updates` · `tooltip.tsx:172` · **accepted** — React 19 batches these state updates; no measured extra render
+- 222 · warning · `exhaustive-deps` · `tooltip.tsx:174` · **follow-up** — inspect callback semantics; avoid mechanical dependency edits
+- 223 · warning · `exhaustive-deps` · `tooltip.tsx:184` · **follow-up** — inspect callback semantics; avoid mechanical dependency edits
+- 224 · error · `no-layout-property-animation` · `tooltip.tsx:320` · **fixed** — verified in changed-scope scan
+- 225 · error · `no-layout-property-animation` · `tooltip.tsx:321` · **fixed** — verified in changed-scope scan
+- 226 · error · `no-layout-property-animation` · `tooltip.tsx:322` · **fixed** — verified in changed-scope scan
+- 227 · error · `no-layout-property-animation` · `tooltip.tsx:330` · **fixed** — verified in changed-scope scan
+- 228 · error · `no-layout-property-animation` · `tooltip.tsx:331` · **fixed** — verified in changed-scope scan
+- 229 · error · `no-layout-property-animation` · `tooltip.tsx:332` · **fixed** — verified in changed-scope scan
+- 230 · error · `no-unguarded-browser-global-in-render-or-hook-init` · `tooltip.tsx:340` · **fixed** — verified in changed-scope scan
+- 231 · error · `no-layout-property-animation` · `tooltip.tsx:341` · **fixed** — verified in changed-scope scan
+- 232 · error · `no-layout-property-animation` · `tooltip.tsx:342` · **fixed** — verified in changed-scope scan
+- 233 · error · `no-layout-property-animation` · `tooltip.tsx:343` · **fixed** — verified in changed-scope scan
+- 234 · error · `no-unguarded-browser-global-in-render-or-hook-init` · `tooltip.tsx:351` · **fixed** — verified in changed-scope scan
+- 235 · error · `no-layout-property-animation` · `tooltip.tsx:352` · **fixed** — verified in changed-scope scan
+- 236 · error · `no-layout-property-animation` · `tooltip.tsx:353` · **fixed** — verified in changed-scope scan
+- 237 · error · `no-layout-property-animation` · `tooltip.tsx:354` · **fixed** — verified in changed-scope scan
 
 ### @ui/voice-dictator
 
-- 258 · error · `require-reduced-motion` · `package.json:0` · **runtime fixed** — frame MotionProvider honors OS setting; isolated-package scan cannot see boundary
-- 259 · warning · `use-lazy-motion` · `voice-dictator.tsx:4` · **deferred** — measure bundle/runtime impact before changing
-- 260 · warning · `no-giant-component` · `voice-dictator.tsx:47` · **deferred** — separate public-API or component-boundary refactor
-- 261 · warning · `prefer-use-effect-event` · `voice-dictator.tsx:353` · **follow-up** — inspect callback semantics; avoid mechanical dependency edits
+- 238 · error · `require-reduced-motion` · `package.json:0` · **runtime fixed** — frame MotionProvider honors OS setting; isolated-package scan cannot see boundary
+- 239 · warning · `use-lazy-motion` · `voice-dictator.tsx:4` · **deferred** — measure bundle/runtime impact before changing
+- 240 · warning · `no-giant-component` · `voice-dictator.tsx:47` · **deferred** — separate public-API or component-boundary refactor
+- 241 · warning · `prefer-use-effect-event` · `voice-dictator.tsx:353` · **follow-up** — inspect callback semantics; avoid mechanical dependency edits
 
 ### @ui/wireframe-orb
 
-- 262 · warning · `unused-dependency` · `package.json:0` · **accepted** — required peer of @react-three/postprocessing
+- 242 · warning · `unused-dependency` · `package.json:0` · **accepted** — required peer of @react-three/postprocessing
